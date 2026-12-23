@@ -1,6 +1,4 @@
-// Supabase > Connect : collez ici l'adresse du projet et la clé PUBLIQUE (publishable).
-// Ne mettez JAMAIS la clé secrète (secret / service_role).
 window.JCI_CONFIG = {
-  url: "",
-  key: ""
+  url: "https://clxmhowwjjduubrsrmgx.supabase.co",
+  key: "sb_publishable_L4_qazFRnImX8FUR5PKvJQ_rgfpQQ9w"
 };
