@@ -387,6 +387,7 @@ a.miniPost:hover{background:rgba(255,255,255,.13)}
 #lb{position:fixed;inset:0;z-index:200;background:rgba(12,9,30,.94);display:grid;place-items:center;padding:20px}#lb figure{margin:0;text-align:center}#lb img{max-width:min(1100px,92vw);max-height:80vh;border-radius:12px;display:block;margin:auto}#lb figcaption{color:#fff;font-weight:600;margin-top:16px}#lb button{position:absolute;color:#fff;background:rgba(255,255,255,.14);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;z-index:2}#lb button:hover{background:rgba(255,255,255,.28)}.lbx{top:18px;right:18px}.lbp{left:14px;top:50%}.lbn{right:14px;top:50%}
 .todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}.todo p{font-size:13.5px;margin:0 0 14px}.todo p>span{margin-inline-end:10px}.todo .done{text-decoration:line-through;opacity:.6}.bar{height:8px;border-radius:9px;background:var(--line);margin:12px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
 @media(max-width:800px){.ptop{grid-template-columns:1fr;gap:28px}.pimg{order:-1;max-height:420px}.miles{grid-template-columns:1fr 1fr}.tools .filters{justify-content:flex-start}.search{flex:1 1 100%}}
+.miles{grid-template-columns:repeat(3,1fr)!important}@media(max-width:600px){.miles{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
@@ -694,7 +695,7 @@ function viewHome(){
        <p style="color:rgba(255,255,255,.85);max-width:640px">${T('pride_p')}</p>
      </div>
    </div></div>
-   <a class="miles" href="#history">${['1977','1978','1986','2027'].map(y=>DB.history.find(h=>h.type!=='president'&&String(h.year).startsWith(y))).filter(Boolean).map(h=>`<span><b>${h.year}</b><i>${h.title}</i></span>`).join('')}</a>
+   <a class="miles" href="#history">${['1977','1986','2027'].map(y=>DB.history.find(h=>h.type!=='president'&&String(h.year).startsWith(y))).filter(Boolean).map(h=>`<span><b>${h.year}</b><i>${h.title}</i></span>`).join('')}</a>
  </section>
 
  <section class="sec" id="news" style="background:#fff"><div class="wrap">
