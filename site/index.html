@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>JCI Jendouba</title>
+<meta name="description" content="JCI Jendouba, organisation locale de la Jeune Chambre Internationale depuis 1977 : actualités, actions, histoire et bureau exécutif.">
+<meta property="og:title" content="JCI Jendouba">
+<meta property="og:description" content="Le leadership prend racine ici. Depuis 1977.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#130F2D;--navy2:#231D52;--blue:#0077B6;--blue2:#0097D7;--cyan:#57BCBC;
+  --gold:#F6B733;--gold2:#FFD36B;--bg:#F5F8FD;--card:#FFFFFF;--ink:#0A1324;--ink2:#1b2744;
+  --muted:#5B6B88;--line:#E4EAF4;--ok:#17B26A;--warn:#F79009;--bad:#F04438;
+  --r:16px;--r2:22px;--sh:0 10px 30px -12px rgba(13,30,80,.25);--sh2:0 24px 60px -20px rgba(13,30,80,.4);
+  --max:1200px;--nav:72px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.rtl{font-family:'Tajawal','Plus Jakarta Sans',sans-serif;direction:rtl}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{line-height:1.12;letter-spacing:-.02em;font-weight:800}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;transition:.2s;white-space:nowrap}
+.btn-p{background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 10px 24px -10px var(--blue)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 30px -10px var(--blue)}
+.btn-g{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#4a3406;box-shadow:0 10px 24px -10px var(--gold)}
+.btn-g:hover{transform:translateY(-2px)}
+.btn-o{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-o:hover{background:rgba(255,255,255,.12)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn-sm{padding:8px 16px;font-size:13px}
+.btn-block{width:100%;justify-content:center}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;background:rgba(0,119,182,.1);color:var(--blue)}
+.tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:7px}
+.tag.ev{background:rgba(87,188,188,.16);color:#0a7d94}
+.tag.an{background:rgba(246,183,51,.18);color:#8a5e00}
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--nav);transition:.28s;display:flex;align-items:center}
+#nav .wrap{display:flex;align-items:center;gap:20px;width:100%}
+#nav.solid{background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 6px 24px -18px rgba(13,30,80,.5)}
+#nav.solid .nlink,#nav.solid .brand b{color:var(--ink)}
+#nav.solid .nlink:hover{color:var(--blue)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800}
+.brand .logo{width:42px;height:42px;flex:none}
+.brand b{font-size:18px;color:#fff;letter-spacing:-.02em;line-height:1}
+.brand small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--blue2);text-transform:uppercase}
+.blogo{background:#fff;border-radius:11px;padding:6px 11px;display:inline-flex;box-shadow:0 3px 12px rgba(8,15,40,.16)}
+.navlinks{display:flex;gap:4px;margin-inline-start:auto}
+.nlink{color:rgba(255,255,255,.88);font-weight:600;font-size:14.5px;padding:8px 14px;border-radius:9px;transition:.15s}
+.nlink:hover{color:#fff;background:rgba(255,255,255,.1)}
+.navright{display:flex;align-items:center;gap:10px;margin-inline-start:8px}
+.lang{display:flex;gap:2px;background:rgba(255,255,255,.14);border-radius:999px;padding:3px}
+#nav.solid .lang{background:#eef3fb}
+.lang button{font-size:12px;font-weight:800;color:inherit;padding:5px 9px;border-radius:999px;opacity:.7}
+#nav.solid .lang button{color:var(--muted)}
+.lang button.on{background:#fff;color:var(--blue);opacity:1;box-shadow:0 2px 8px -2px rgba(0,0,0,.2)}
+#nav.solid .lang button.on{background:var(--blue);color:#fff}
+.burger{display:none;width:42px;height:42px;border-radius:11px;align-items:center;justify-content:center}
+.burger span{width:20px;height:2px;background:currentColor;position:relative;color:#fff}
+#nav.solid .burger{color:var(--ink)}
+.burger span::before,.burger span::after{content:'';position:absolute;left:0;width:20px;height:2px;background:currentColor}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+/* HERO */
+.hero{position:relative;background:var(--navy);color:#fff;padding:calc(var(--nav) + 70px) 0 110px;overflow:hidden}
+.hero .mesh{position:absolute;inset:0;background:
+  radial-gradient(60% 55% at 78% 8%,rgba(87,188,188,.45),transparent 60%),
+  radial-gradient(55% 50% at 12% 90%,rgba(0,119,182,.5),transparent 60%),
+  radial-gradient(40% 40% at 90% 85%,rgba(246,183,51,.22),transparent 60%),
+  linear-gradient(160deg,#130F2D,#231D52 55%,#130F2D);animation:float 16s ease-in-out infinite alternate}
+@keyframes float{to{transform:scale(1.12) translate(-3%,2%)}}
+.hero .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,62px);margin:18px 0}
+.hero h1 .grad{background:linear-gradient(100deg,#7FD3F5,#7ADCD3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:rgba(255,255,255,.82);max-width:520px}
+.hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.hero .trust{display:flex;gap:26px;margin-top:40px;flex-wrap:wrap}
+.hero .trust .t b{font-size:30px;font-weight:800;background:linear-gradient(120deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .trust .t span{display:block;font-size:12.5px;color:rgba(255,255,255,.7);font-weight:600}
+.heroCard{position:relative}
+.glassCard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r2);backdrop-filter:blur(16px);padding:22px;box-shadow:var(--sh2)}
+.heroCard .badge50{position:absolute;top:-22px;right:-10px;z-index:3;background:linear-gradient(130deg,var(--gold),var(--gold2));color:#4a3406;font-weight:800;border-radius:16px;padding:12px 16px;text-align:center;line-height:1;box-shadow:0 16px 30px -12px rgba(246,183,51,.6);transform:rotate(4deg)}
+.heroCard .badge50 b{font-size:26px;display:block}
+.heroCard .badge50 span{font-size:10px;letter-spacing:.1em}
+.miniPost{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:rgba(255,255,255,.06);margin-top:10px}
+.miniPost .ic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;flex:none;background:linear-gradient(135deg,var(--blue),var(--cyan));font-size:20px}
+.miniPost h5{font-size:14px;font-weight:700}.miniPost small{color:rgba(255,255,255,.6);font-size:12px}
+/* HERO SLIDES */
+.heroslides{position:absolute;inset:0;z-index:0}
+.heroslides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.5s ease;transform:scale(1.04)}
+.heroslides img.on{opacity:1}
+.heroveil{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(19,15,45,.94) 0%,rgba(19,15,45,.8) 42%,rgba(19,15,45,.62) 100%)}
+.hero .grid,.hero .wrap{z-index:2}
+/* GALLERY / NOS ACTIONS */
+.galrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 16px;-webkit-overflow-scrolling:touch}
+.galrow::-webkit-scrollbar{height:8px}.galrow::-webkit-scrollbar-thumb{background:var(--line);border-radius:999px}
+.gcard{flex:0 0 auto;width:340px;min-width:0;scroll-snap-align:start;border-radius:var(--r2);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:#fff;margin:0;transition:.25s}
+.gcard:hover{transform:translateY(-5px);box-shadow:var(--sh2)}
+.gcard img{width:100%;height:230px;object-fit:cover;display:block}
+.gcard figcaption{padding:15px 17px}
+.gcard figcaption b{display:block;margin-top:6px;font-size:15.5px;line-height:1.3}
+.galnav{display:flex;gap:10px;justify-content:center;margin-top:22px}
+.galnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);font-size:18px;background:#fff;box-shadow:var(--sh);transition:.2s}
+.galnav button:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+@media(max-width:600px){.gcard{width:280px}.gcard img{height:190px}}
+/* SECTIONS */
+.sec{padding:84px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(26px,3.4vw,40px);margin:12px 0 10px}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:26px;transition:.25s;box-shadow:var(--sh)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh2);border-color:rgba(0,119,182,.35)}
+.domain .ic{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;font-size:26px;margin-bottom:16px;background:linear-gradient(135deg,rgba(0,119,182,.14),rgba(87,188,188,.14))}
+.domain h3{font-size:19px;margin-bottom:7px}
+.domain p{color:var(--muted);font-size:14.5px}
+/* PRIDE / Barouni */
+.pride{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:30px;padding:48px;position:relative;overflow:hidden}
+.pride::after{content:'';position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(246,183,51,.3),transparent 70%)}
+.pride .in{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+.pride .pic{width:150px;height:150px;border-radius:24px;border:3px solid rgba(246,183,51,.6);flex:none;overflow:hidden;box-shadow:var(--sh2)}
+.pride h2{font-size:30px}
+.pride .yr{color:var(--gold2);font-weight:800;letter-spacing:.1em;font-size:13px;text-transform:uppercase}
+/* MISSION & VISION */
+.mvband{background:#fff;border-block:1px solid var(--line)}
+.mvgrid{display:grid;grid-template-columns:1fr 1px 1fr;gap:44px;align-items:stretch;max-width:1020px;margin:0 auto}
+.mvsep{background:linear-gradient(var(--line),transparent)}
+.mv{text-align:center;padding:4px 8px}
+.mv .ic{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;border:1.5px solid var(--line);background:#fff}
+.mvlabel{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.mv .q{font-size:21px;font-weight:700;line-height:1.42;color:var(--ink);letter-spacing:-.01em}
+.mv .orig{margin-top:14px;font-size:13px;color:var(--muted);font-style:italic}
+@media(max-width:800px){.mvgrid{grid-template-columns:1fr;gap:10px}.mvsep{height:1px;width:64%;margin:14px auto}}
+/* HISTORY / TIMELINE */
+.subhero{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:calc(var(--nav) + 46px) 0 58px;overflow:hidden}
+.subhero .rings{position:absolute;top:-70px;inset-inline-end:-70px;width:340px;height:340px;border-radius:50%;border:38px solid rgba(255,255,255,.045)}
+.subhero .rings::after{content:'';position:absolute;inset:46px;border-radius:50%;border:28px solid rgba(87,188,188,.09)}
+.subhero .wrap{position:relative;z-index:2}
+.crumb{font-size:13.5px;color:rgba(255,255,255,.62);font-weight:600;margin-bottom:16px}
+.crumb a:hover{color:#fff}
+.subhero h1{font-size:clamp(32px,4.5vw,52px)}
+.subhero p{color:rgba(255,255,255,.82);max-width:580px;margin-top:14px;font-size:17px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:42px}
+.fchip{font-weight:700;font-size:13.5px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);color:var(--muted);transition:.2s;background:#fff}
+.fchip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tl{max-width:840px;margin:0 auto;position:relative}
+.tl::before{content:'';position:absolute;inset-inline-start:118px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.tlrow{display:grid;grid-template-columns:100px 1fr;gap:30px;position:relative;padding:8px 0 24px}
+.tlyear{text-align:end;font-weight:800;font-size:16px;color:var(--blue);padding-top:18px}
+.tldot{position:absolute;inset-inline-start:111px;top:24px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--blue);z-index:2}
+.tlrow.hl .tldot{border-color:var(--gold);box-shadow:0 0 0 5px rgba(246,183,51,.18)}
+.tlcard{background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:20px 22px;box-shadow:var(--sh);transition:.2s}
+.tlcard:hover{box-shadow:var(--sh2);transform:translateY(-2px)}
+.tlrow.hl .tlcard{border-color:rgba(246,183,51,.5);background:linear-gradient(120deg,#fff,#fffaf0)}
+.tlcard .tt{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:5px}
+.tlcard h3{font-size:18px}
+.tlcard .names{font-weight:700;font-size:15px;margin-top:2px}
+.tlcard .names a{color:var(--blue);border-bottom:1px dashed rgba(0,119,182,.5)}
+.tlcard .names a:hover{color:var(--navy)}
+.tlcard .names a::after{content:' ↗';font-size:11px;opacity:.7}
+.tlcard p{color:var(--muted);font-size:14.5px;margin-top:5px}
+.tlbadge{font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:6px;background:rgba(0,119,182,.12);color:var(--blue)}
+.tlbadge.m{background:rgba(246,183,51,.18);color:#8a5e00}
+@media(max-width:600px){.tl::before{inset-inline-start:7px}.tlrow{grid-template-columns:1fr;gap:4px;padding-inline-start:30px}.tlyear{text-align:start;padding-top:0}.tldot{inset-inline-start:0;top:6px}}
+/* PARTNERS */
+.partners{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.pt{aspect-ratio:3/2;border:1px solid var(--line);border-radius:16px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px;box-shadow:var(--sh);transition:.25s;text-align:center}
+.pt:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:rgba(0,119,182,.3)}
+.pt .mark{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:16px}
+.pt b{font-size:13px;line-height:1.2}.pt small{font-size:11px;color:var(--muted)}
+.pt.ph{border-style:dashed;background:var(--bg)}
+@media(max-width:900px){.partners{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.partners{grid-template-columns:repeat(2,1fr)}}
+/* POSTS */
+.postCard{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.postCard .cover{height:150px;position:relative;display:grid;place-items:center;color:#fff}
+.postCard .cover .em{font-size:48px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.25))}
+.postCard .body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.postCard .meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);font-weight:600}
+.postCard h3{font-size:19px}
+.postCard p{color:var(--muted);font-size:14.5px;flex:1}
+.postCard .auth{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;margin-top:4px}
+/* BUREAU */
+.bureauGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.bcard{text-align:center;padding:26px 18px}
+.bcard .av{width:92px;height:92px;border-radius:50%;margin:0 auto 14px;overflow:hidden;box-shadow:var(--sh)}
+.bcard h4{font-size:17px}
+.bcard .role{font-size:12.5px;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.05em;margin:3px 0 10px}
+.bcard .soc{display:flex;gap:8px;justify-content:center}
+.bcard .soc a{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font-size:14px;transition:.2s}
+.bcard .soc a:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.yearTabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.yearTab{font-weight:800;font-size:14px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);color:var(--muted);transition:.2s}
+.yearTab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* TREE */
+.tree{display:flex;flex-direction:column;align-items:center;gap:0}
+.tnode{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 20px;box-shadow:var(--sh);position:relative;min-width:320px}
+.tnode.root{border:2px solid var(--gold);background:linear-gradient(120deg,#fff,#fffaf0)}
+.tnode .av{width:50px;height:50px;border-radius:13px;overflow:hidden;flex:none}
+.tnode h5{font-size:15px}.tnode small{color:var(--muted);font-size:12.5px;font-weight:600}
+.tconn{width:2px;height:26px;background:linear-gradient(var(--blue),var(--line))}
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,.72);padding:60px 0 28px;margin-top:40px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h5{color:#fff;font-size:14px;margin-bottom:14px;letter-spacing:.04em}
+footer a{display:block;padding:5px 0;font-size:14px;transition:.15s}
+footer a:hover{color:var(--cyan)}
+footer .bot{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+/* AUTH */
+.authWrap{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}
+.authSide{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:56px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.authSide .mesh{position:absolute;inset:0;background:radial-gradient(50% 50% at 80% 20%,rgba(87,188,188,.4),transparent),radial-gradient(50% 50% at 10% 90%,rgba(0,119,182,.5),transparent)}
+.authSide .in{position:relative;z-index:2}
+.authForm{display:flex;flex-direction:column;justify-content:center;padding:56px;max-width:560px;margin:0 auto;width:100%}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px;color:var(--ink2)}
+.field input,.field textarea,.field select{width:100%;padding:12px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:15px;transition:.15s;background:#fff}
+.field input:focus,.field textarea:focus,.field select:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,119,182,.12)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.demoNote{background:rgba(0,119,182,.07);border:1px dashed rgba(0,119,182,.4);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--ink2);margin-top:18px}
+.demoNote b{color:var(--blue)}
+.demoBtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.demoBtns button{font-size:12px;font-weight:700;padding:7px 12px;border-radius:9px;border:1px solid var(--line);background:#fff}
+.demoBtns button:hover{border-color:var(--blue);color:var(--blue)}
+/* APP SHELL (dashboard) */
+.shell{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.side{background:var(--navy);color:#fff;padding:22px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:6px}
+.side .brand{margin:4px 8px 20px}.side .brand b{font-size:16px}
+.snav{color:rgba(255,255,255,.72);font-weight:600;font-size:14.5px;padding:11px 14px;border-radius:12px;display:flex;align-items:center;gap:11px;transition:.15s;width:100%;text-align:start}
+.snav .em{font-size:17px}
+.snav:hover{background:rgba(255,255,255,.08);color:#fff}
+.snav.on{background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 10px 22px -12px var(--blue)}
+.side .spacer{flex:1}
+.main{padding:28px 34px;overflow:auto}
+.topbar{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.topbar h1{font-size:26px}
+.topbar .sp{flex:1}
+.bell{position:relative;width:44px;height:44px;border-radius:13px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:19px}
+.bell .dot{position:absolute;top:8px;right:9px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--bad);color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}
+.who{display:flex;align-items:center;gap:11px}
+.who .av{width:42px;height:42px;border-radius:12px;overflow:hidden}
+.who b{font-size:14px;display:block;line-height:1.2}.who small{font-size:12px;color:var(--muted)}
+.statRow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:22px;box-shadow:var(--sh)}
+.stat .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:21px;margin-bottom:14px}
+.stat b{font-size:30px;font-weight:800}.stat span{color:var(--muted);font-size:13.5px;font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:24px;box-shadow:var(--sh);margin-bottom:22px}
+.panel h3{font-size:18px;margin-bottom:4px}
+.panel .ph{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.panel .ph .sp{flex:1}
+table{width:100%;border-collapse:collapse}
+th{text-align:start;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.urow{display:flex;align-items:center;gap:11px}
+.urow .av{width:38px;height:38px;border-radius:11px;overflow:hidden;flex:none}
+.badge{font-size:11px;font-weight:800;padding:4px 10px;border-radius:7px;text-transform:uppercase;letter-spacing:.03em}
+.badge.owner{background:#2b1055;color:#c9a7ff}
+.badge.president{background:rgba(246,183,51,.18);color:#8a5e00}
+.badge.bureau{background:rgba(0,119,182,.14);color:var(--blue)}
+.badge.member{background:#eef2f8;color:var(--muted)}
+.badge.pending{background:rgba(247,144,9,.15);color:#b25b00}
+.notifItem{display:flex;gap:14px;padding:16px;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;transition:.15s}
+.notifItem.unread{background:rgba(0,119,182,.045);border-color:rgba(0,119,182,.3)}
+.notifItem .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:18px;flex:none;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff}
+.seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
+.seg button{font-weight:700;font-size:13px;padding:8px 16px;border-radius:9px;color:var(--muted)}
+.seg button.on{background:#fff;color:var(--blue);box-shadow:var(--sh)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chk{display:flex;align-items:center;gap:9px;padding:9px 12px;border:1.5px solid var(--line);border-radius:11px;font-size:13.5px;font-weight:600;cursor:pointer}
+.chk.on{border-color:var(--blue);background:rgba(0,119,182,.07);color:var(--blue)}
+.chk input{display:none}
+/* MODAL */
+.modalBg{position:fixed;inset:0;background:rgba(19,15,45,.55);backdrop-filter:blur(4px);z-index:90;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:.2s}
+.modalBg.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:var(--r2);padding:28px;max-width:520px;width:100%;box-shadow:var(--sh2);transform:translateY(16px) scale(.98);transition:.25s;max-height:90vh;overflow:auto}
+.modalBg.show .modal{transform:none}
+.modal h3{font-size:21px;margin-bottom:4px}
+.modalX{position:absolute}
+/* TOAST */
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);z-index:120;display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none}
+.toast{background:var(--ink);color:#fff;padding:13px 20px;border-radius:13px;font-weight:600;font-size:14px;box-shadow:var(--sh2);opacity:0;transform:translateY(12px);transition:.3s;display:flex;align-items:center;gap:10px}
+.toast.in{opacity:1;transform:none}
+.toast.ok{background:linear-gradient(120deg,#0e9f6e,#17B26A)}
+.toast.err{background:linear-gradient(120deg,#d92d20,#F04438)}
+/* DEMO SWITCHER */
+#demo{position:fixed;bottom:18px;inset-inline-end:18px;z-index:80;background:rgba(19,15,45,.92);backdrop-filter:blur(10px);color:#fff;border-radius:16px;padding:12px;box-shadow:var(--sh2);width:220px;transition:.25s;border:1px solid rgba(255,255,255,.1)}
+#demo.min{width:52px;height:52px;padding:0;display:grid;place-items:center;cursor:pointer}
+#demo.min .body{display:none}
+#demo .hd{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:10px;cursor:pointer}
+#demo .body button{width:100%;text-align:start;font-size:13px;font-weight:600;color:#fff;padding:9px 11px;border-radius:10px;margin-bottom:5px;display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.06)}
+#demo .body button:hover{background:rgba(255,255,255,.14)}
+#demo .body button .em{font-size:15px}
+#demo .fold{position:absolute;top:10px;inset-inline-end:10px;font-size:11px;opacity:.6;cursor:pointer}
+.empty{text-align:center;padding:40px 20px;color:var(--muted)}
+.empty .em{font-size:40px;display:block;margin-bottom:10px;opacity:.5}
+@media(max-width:1024px){
+ .hero .wrap{grid-template-columns:1fr}.heroCard{display:none}
+ .grid4,.bureauGrid,.statRow{grid-template-columns:repeat(2,1fr)}
+ .navlinks,.navright .lang{display:none}.burger{display:flex}
+ .shell{grid-template-columns:1fr}.side{display:none}
+ .authWrap{grid-template-columns:1fr}.authSide{display:none}
+ .pride .in{grid-template-columns:1fr;text-align:center}.pride .pic{margin:0 auto}
+ footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){.grid4,.grid3,.grid2,.bureauGrid,.statRow,.row2{grid-template-columns:1fr}.main{padding:18px}.sec{padding:56px 0}.pride{padding:30px}}
+/* review pass */
+.postCard h3,.postCard p,.gcard b,.tlcard h3,.tlcard p,.mv .orig,.miniPost h5{unicode-bidi:plaintext}
+
+#nav:not(.solid) .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}#nav:not(.solid) .btn-ghost:hover{background:rgba(255,255,255,.12)}#nav:not(.solid) .lang button:not(.on){color:#fff;opacity:.9}
+.brand{flex:none}.brand img{max-width:none}.nlink{white-space:nowrap}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+section[id]{scroll-margin-top:40px}
+.mvlabel[style]{color:#946200!important}
+.domain .ic{color:var(--blue)}
+.bureauGrid{display:flex;flex-wrap:wrap;justify-content:center}.bureauGrid .bcard{flex:0 1 214px}.bcard .soc a{color:var(--ink2)}.bcard .soc a:hover{color:#fff}
+.partners{display:flex;flex-wrap:wrap;justify-content:center}.pt{flex:0 1 250px;aspect-ratio:auto;padding:26px 14px}
+.postCard .cover{height:200px;overflow:hidden}.postCard .cover img{width:100%;height:100%;object-fit:cover;object-position:50% var(--fy,30%);display:block}
+.postCard .meta{flex-wrap:wrap}.miniPost .ic{overflow:hidden}
+.heroslides img{object-position:50% 45%}
+.tnode h5 a{color:var(--blue)}
+.ft{display:block;padding:5px 0;font-size:14px}footer a{overflow-wrap:anywhere}
+.ck{display:inline-flex!important;align-items:center;gap:8px;font-size:14px;font-weight:600;margin-inline-end:18px;cursor:pointer}.ck input{width:18px!important;height:18px;accent-color:var(--blue)}
+.lbl{width:100%;font:700 14px/1.4 inherit;font-family:inherit;border:1px solid transparent;border-radius:7px;padding:3px 6px;margin-inline-start:-7px;background:none;color:inherit;text-overflow:ellipsis}.lbl:hover,.lbl:focus{border-color:var(--line);background:#fff}
+.notifItem>div{min-width:0}.notifItem .btn{align-self:center;padding:9px 11px}
+.side{overflow-y:auto}.main{min-width:0}.panel{overflow-x:auto}.badge{white-space:nowrap}.bell{flex:none}
+#demo.min{width:auto;height:38px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:700}
+.mtabs{display:none}
+@media(max-width:1180px) and (min-width:1025px){.nlink{padding:8px 9px;font-size:13.5px}.navright .btn{padding:8px 12px}#nav .wrap{gap:10px}}
+@media(max-width:1024px){.navright{margin-inline-start:auto}
+ .mtabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:0;z-index:30;background:var(--navy);margin:-28px -34px 22px;padding:10px 16px;scrollbar-width:none}
+ .mtabs button{display:flex;align-items:center;gap:7px;flex:none;color:rgba(255,255,255,.8);font-weight:600;font-size:13.5px;padding:10px 13px;border-radius:10px}.mtabs .on{background:var(--blue);color:#fff}
+ .main{overflow:visible}}
+@media(max-width:620px){.mtabs{margin:-18px -18px 18px}.statRow,#about .grid4{grid-template-columns:1fr 1fr;gap:12px}.stat,.domain{padding:16px}.domain p{font-size:13.5px}.stat b{font-size:24px}
+ .bureauGrid{gap:12px}.bureauGrid .bcard{flex:0 1 calc(50% - 6px);padding:20px 8px}.bcard .role{font-size:11px}.pt{flex:1 1 40%}
+ .topbar h1{font-size:21px}.topbar p,.who>div:last-child{display:none}.tnode{min-width:0;width:100%}.navright .btn-p{display:none}.panel{padding:18px}table{min-width:520px}
+ .hero{padding-bottom:70px}.authForm{padding:32px 22px}}
+/* upgrade pass */
+.bootbox{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;gap:22px;padding:24px;font-weight:600}.bootbox p{max-width:460px}.linkb{display:block;margin:16px auto 0;color:var(--blue);font-weight:700;font-size:14px}.sel{padding:9px 10px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14px;max-width:190px}
+.dev b{color:#fff}
+
+#nav.solid .burger span{color:var(--ink)}
+@media(max-width:800px){.miles{row-gap:26px}.miles span:nth-child(n+3)::before{top:0}.miles span:nth-child(n+3){padding-top:24px}}
+
+.postCard .cover img{position:absolute;inset:0}
+
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.postCard .cover{position:relative;display:grid}.postCard h3 a:hover{color:var(--blue)}.soon{position:absolute;top:14px;inset-inline-start:14px;background:var(--gold);color:#3d2b00;font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px}
+a.miniPost:hover{background:rgba(255,255,255,.13)}
+.tools{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:34px}
+.search{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:0 18px;color:var(--muted);flex:0 1 340px}.search input{border:0;outline:0;background:none;font:inherit;font-size:15px;padding:12px 0;width:100%;color:var(--ink)}.search:focus-within{border-color:var(--blue)}.search.sm{flex:0 1 240px;padding:0 14px}.search.sm input{padding:9px 0;font-size:14px}
+.postPage{padding-top:34px;padding-bottom:70px}.backl{display:inline-flex;gap:8px;align-items:center;color:var(--blue);font-weight:700;margin-bottom:26px}.rtl .backl svg,.rtl .galnav svg{transform:scaleX(-1)}
+.ptop{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}.ptop>div:only-child{grid-column:1/-1;max-width:760px}.ptop h1{font-size:clamp(30px,4vw,48px);margin:16px 0 18px;text-wrap:balance}
+.pimg{width:100%;max-height:620px;object-fit:contain;object-position:top;border-radius:var(--r2);cursor:zoom-in}
+.pmeta{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:600;color:var(--ink2)}.pmeta span{display:inline-flex;gap:8px;align-items:center}.pmeta svg{color:var(--blue)}
+.pbody{font-size:18px;line-height:1.7;margin:24px 0 28px;color:var(--ink2);unicode-bidi:plaintext}.pact{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.also{margin:64px 0 24px;font-size:26px}
+.miles{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:2px solid var(--cyan)}.miles span{padding:22px 18px 6px 0;position:relative}.miles span::before{content:'';position:absolute;top:-8px;inset-inline-start:0;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--blue)}.miles b{display:block;font-size:22px;color:var(--navy)}.miles i{font-style:normal;color:var(--muted);font-size:14.5px;font-weight:600}.miles:hover i{color:var(--blue)}
+.gcard img{cursor:zoom-in}.galnav button{display:grid;place-items:center}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(12,9,30,.94);display:grid;place-items:center;padding:20px}#lb figure{margin:0;text-align:center}#lb img{max-width:min(1100px,92vw);max-height:80vh;border-radius:12px;display:block;margin:auto}#lb figcaption{color:#fff;font-weight:600;margin-top:16px}#lb button{position:absolute;color:#fff;background:rgba(255,255,255,.14);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;z-index:2}#lb button:hover{background:rgba(255,255,255,.28)}.lbx{top:18px;right:18px}.lbp{left:14px;top:50%}.lbn{right:14px;top:50%}
+.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}.todo p{font-size:13.5px;margin:0 0 14px}.todo p>span{margin-inline-end:10px}.todo .done{text-decoration:line-through;opacity:.6}.bar{height:8px;border-radius:9px;background:var(--line);margin:12px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+@media(max-width:800px){.ptop{grid-template-columns:1fr;gap:28px}.pimg{order:-1;max-height:420px}.miles{grid-template-columns:1fr 1fr}.tools .filters{justify-content:flex-start}.search{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<div id="app"></div>
+<div id="modalBg" class="modalBg"><div id="modal" class="modal"></div></div>
+<div id="toast"></div>
+<div id="demo"></div>
+<script src="media.js"></script>
+<script>
+/* ============ JCI JENDOUBA — prototype front-end ============
+   Demo data + in-browser state (localStorage). Not a production backend:
+   real multi-user accounts/notifications use the Supabase schema shipped alongside. */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const KEY='jci_jendouba_v6',OLD_KEY='jci_jendouba_v5';
+const E=v=>String(v??'').trim().replace(/[&<>"'`]/g,c=>'&#'+c.charCodeAt(0)+';');
+const safeUrl=v=>/^https?:\/\//i.test(String(v||'').trim())?E(v):'';
+const IC={"home": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "publish": "<path d=\"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\" /> <path d=\"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z\" />", "notifs": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "profile": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "members": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "broadcast": "<path d=\"M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z\" /> <path d=\"M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14\" /> <path d=\"M8 6v8\" />", "handover": "<path d=\"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526\" /> <circle cx=\"12\" cy=\"8\" r=\"6\" />", "histoire": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "galerie": "<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\" /> <circle cx=\"9\" cy=\"9\" r=\"2\" /> <path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\" />", "owner": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "site": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\" /> <path d=\"M2 12h20\" />", "out": "<path d=\"m16 17 5-5-5-5\" /> <path d=\"M21 12H9\" /> <path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\" />", "mail": "<path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\" /> <rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" />", "phone": "<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\" />", "link": "<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13\" /> <path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11\" /> <path d=\"m9 15 6-6\" />", "cal": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "trash": "<path d=\"M10 11v6\" /> <path d=\"M14 11v6\" /> <path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\" /> <path d=\"M3 6h18\" /> <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z\" />", "brief": "<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\" /> <rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" />"};
+Object.assign(IC,{"search": "<path d=\"m21 21-4.34-4.34\" /> <circle cx=\"11\" cy=\"11\" r=\"8\" />", "edit": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "prev": "<path d=\"m15 18-6-6 6-6\" />", "next": "<path d=\"m9 18 6-6-6-6\" />", "ok": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m16 9-5.5 5.5L8 12\" />", "calp": "<path d=\"M16 18h6\" /> <path d=\"M16 2v3\" /> <path d=\"M19 15v6\" /> <path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\" /> <path d=\"M3 9h18\" /> <path d=\"M8 2v3\" />", "back": "<path d=\"m12 19-7-7 7-7\" /> <path d=\"M19 12H5\" />", "copy": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\" /> <path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\" />"});
+const ico=(n,s=20)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex:none" aria-hidden="true">${IC[n]||''}</svg>`;
+
+let CUR_YEAR=2027;
+const MEDIA=window.MEDIA||{logo:null,photos:[]};
+const MEDIA_MAP=Object.fromEntries((MEDIA.photos||[]).map(p=>[p.id,p.src]));
+const galSrc=g=>g.src||MEDIA_MAP[g.srcId]||'';
+function brandLogo(dark=false,h=34){return MEDIA.logo?`<span class="blogo"><img src="${MEDIA.logo}" alt="JCI Jendouba" style="height:${h}px;display:block"></span>`:logoSVG();}
+
+/* ---------- i18n (chrome strings) ---------- */
+const I18N={
+ fr:{nav_home:"Accueil",nav_about:"À propos",nav_actions:"Nos actions",nav_news:"Actualités",nav_bureau:"Le bureau",nav_join:"Rejoindre",login:"Se connecter",logout:"Déconnexion",
+   hero_tag:"Jeune Chambre Internationale · Jendouba",hero_h1a:"Le leadership",hero_h1b:"prend racine ici.",
+   hero_p:"Depuis 1977, la JCI Jendouba forme les jeunes citoyens actifs de 18 à 40 ans à agir, diriger et transformer leur communauté.",
+   hero_cta1:"Devenir membre",hero_cta2:"Découvrir la JCI",
+   s_1977:"Année de fondation",s_age:"Âge des membres",s_dom:"Domaines d'action",s_pays:"Pays dans le réseau",
+   dom_title:"Quatre domaines d'opportunité",dom_sub:"La JCI développe le leadership à travers des projets concrets.",
+   news_title:"Dernières actualités",news_sub:"Événements, formations et annonces du bureau.",news_all:"Voir toutes les actualités",
+   bureau_title:"Le bureau exécutif",bureau_sub:"Les leaders qui portent la JCI Jendouba, année après année.",bureau_all:"Historique & arbre des présidents",
+   join_title:"Faites le premier pas.",join_sub:"Créez votre compte membre et rejoignez un réseau mondial de jeunes leaders.",join_btn:"Créer mon compte",
+   contact:"Contact",dashboard:"Mon espace",
+   pride_yr:"Fierté de Jendouba · 1986",pride_name:"Mohamed Moncef Barouni",pride_role:"Président Mondial de la JCI — Premier Président Africain",
+   pride_p:"Issu de notre région, il fut élu Président Mondial de la Jeune Chambre Internationale en 1986, premier Africain à occuper cette fonction. Un héritage qui inspire chaque génération de la JCI Jendouba.",
+   mv_title:"Mission & Vision",mission_label:"Notre mission",vision_label:"Notre vision",
+   mission_txt:"Offrir des opportunités de développement du leadership qui donnent aux jeunes les moyens de créer un changement positif.",
+   vision_txt:"Être le premier réseau mondial de jeunes leaders.",
+   partners_title:"Nos partenaires",partners_sub:"Ils soutiennent la JCI Jendouba et portent nos actions.",
+   hist_title:"Notre histoire",hist_sub:"Découvrez les jalons du chapitre, de sa fondation à son cinquantième anniversaire, et les président·e·s qui l'ont porté.",hist_add:"Historique & présidents",
+   act_eyebrow:"En action",act_title:"Nos actions",act_sub:"Retour en images sur les projets, formations et événements de la JCI Jendouba.",nav_gallery:"Galerie"},
+ en:{nav_home:"Home",nav_about:"About",nav_actions:"Our actions",nav_news:"News",nav_bureau:"The board",nav_join:"Join",login:"Sign in",logout:"Sign out",
+   hero_tag:"Junior Chamber International · Jendouba",hero_h1a:"Leadership",hero_h1b:"takes root here.",
+   hero_p:"Since 1977, JCI Jendouba empowers active young citizens aged 18–40 to act, lead and transform their community.",
+   hero_cta1:"Become a member",hero_cta2:"Discover JCI",
+   s_1977:"Founded",s_age:"Member age",s_dom:"Areas of action",s_pays:"Countries in the network",
+   dom_title:"Four areas of opportunity",dom_sub:"JCI builds leadership through concrete projects.",
+   news_title:"Latest news",news_sub:"Events, trainings and board announcements.",news_all:"See all news",
+   bureau_title:"The executive board",bureau_sub:"The leaders carrying JCI Jendouba, year after year.",bureau_all:"History & presidents tree",
+   join_title:"Take the first step.",join_sub:"Create your member account and join a global network of young leaders.",join_btn:"Create my account",
+   contact:"Contact",dashboard:"My space",
+   pride_yr:"Pride of Jendouba · 1986",pride_name:"Mohamed Moncef Barouni",pride_role:"JCI World President — First African President",
+   pride_p:"Born of our region, he was elected World President of Junior Chamber International in 1986 — the first African to hold the office. A legacy that inspires every generation of JCI Jendouba.",
+   mv_title:"Mission & Vision",mission_label:"Our mission",vision_label:"Our vision",
+   mission_txt:"To provide leadership development opportunities that empower young people to create positive change.",
+   vision_txt:"To be the foremost global network of young leaders.",
+   partners_title:"Our partners",partners_sub:"They support JCI Jendouba and power our actions.",
+   hist_title:"Our history",hist_sub:"Explore the chapter's milestones, from its founding to its 50th anniversary, and the presidents who shaped it.",hist_add:"History & presidents",
+   act_eyebrow:"In action",act_title:"Our actions",act_sub:"A look back at JCI Jendouba's projects, trainings and events.",nav_gallery:"Gallery"},
+ ar:{nav_home:"الرئيسية",nav_about:"من نحن",nav_actions:"أنشطتنا",nav_news:"الأخبار",nav_bureau:"المكتب",nav_join:"انضمّ إلينا",login:"تسجيل الدخول",logout:"خروج",
+   hero_tag:"الغرفة الفتية العالمية · جندوبة",hero_h1a:"القيادة",hero_h1b:"تتجذّر هنا.",
+   hero_p:"منذ 1977، تُكوّن الغرفة الفتية العالمية بجندوبة الشباب الناشط من 18 إلى 40 سنة على المبادرة والقيادة وتغيير مجتمعهم.",
+   hero_cta1:"كن عضوًا",hero_cta2:"اكتشف الغرفة",
+   s_1977:"سنة التأسيس",s_age:"سنّ الأعضاء",s_dom:"مجالات العمل",s_pays:"دولة في الشبكة",
+   dom_title:"أربعة مجالات للفرص",dom_sub:"تنمّي الغرفة القيادة عبر مشاريع ملموسة.",
+   news_title:"آخر الأخبار",news_sub:"فعاليات وتكوينات وإعلانات المكتب.",news_all:"كل الأخبار",
+   bureau_title:"المكتب التنفيذي",bureau_sub:"القادة الذين يحملون الغرفة بجندوبة، سنة بعد سنة.",bureau_all:"التاريخ وشجرة الرؤساء",
+   join_title:"اخطُ الخطوة الأولى.",join_sub:"أنشئ حساب العضوية وانضمّ إلى شبكة عالمية من القادة الشباب.",join_btn:"إنشاء حسابي",
+   contact:"اتصل بنا",dashboard:"فضائي",
+   pride_yr:"فخر جندوبة · 1986",pride_name:"محمد المنصف باروني",pride_role:"الرئيس العالمي للغرفة الفتية — أول رئيس إفريقي",
+   pride_p:"من أبناء جهتنا، انتُخب رئيسًا عالميًا للغرفة الفتية العالمية سنة 1986، أول إفريقي يتولى هذا المنصب. إرث يلهم كل جيل من الغرفة بجندوبة.",
+   mv_title:"الرسالة والرؤية",mission_label:"رسالتنا",vision_label:"رؤيتنا",
+   mission_txt:"توفير فرص لتنمية القيادة تُمكّن الشباب من إحداث تغيير إيجابي.",
+   vision_txt:"أن نكون الشبكة العالمية الأولى للقادة الشباب.",
+   partners_title:"شركاؤنا",partners_sub:"يدعمون الغرفة الفتية بجندوبة ويساندون أنشطتنا.",
+   hist_title:"تاريخنا",hist_sub:"اكتشف محطات الفرع، من تأسيسه إلى عيده الخمسين، والرؤساء الذين حملوه.",hist_add:"التاريخ والرؤساء",
+   act_eyebrow:"في الميدان",act_title:"أنشطتنا",act_sub:"جولة مصوّرة في مشاريع وتكوينات وفعاليات الغرفة الفتية بجندوبة.",nav_gallery:"معرض الصور"}
+};
+Object.entries({"fr": {"years": "ANS", "d1": "Individuel", "d1t": "Formations, mentorat et développement personnel des membres.", "d2": "Communauté", "d2t": "Projets citoyens à impact durable au service de Jendouba.", "d3": "International", "d3t": "Un réseau de plus de 100 pays, des conventions et des échanges.", "d4": "Business", "d4t": "Entrepreneuriat, networking et opportunités économiques.", "all": "Tout", "debuts": "Les débuts", "rayonnement": "Rayonnement", "archives": "Archives récentes", "a50": "50 ans", "tree": "Arbre des présidents", "tree_sub": "Les présidences connues de la JCI Jendouba.", "cur": "En exercice", "ex": "Ancienne présidence", "world": "Président mondial de la JCI en 1986", "foot": "Organisation locale membre de la Jeune Chambre Internationale. Former des leaders, créer un impact durable.", "dom_eye": "Agir"}, "en": {"years": "YEARS", "d1": "Individual", "d1t": "Training, mentoring and personal growth for members.", "d2": "Community", "d2t": "Citizen projects with lasting impact for Jendouba.", "d3": "International", "d3t": "A network of 100+ countries, conventions and exchanges.", "d4": "Business", "d4t": "Entrepreneurship, networking and economic opportunities.", "all": "All", "debuts": "The beginnings", "rayonnement": "World stage", "archives": "Recent archives", "a50": "50 years", "tree": "Presidents tree", "tree_sub": "The known presidencies of JCI Jendouba.", "cur": "In office", "ex": "Past presidency", "world": "JCI World President in 1986", "foot": "A local organization of Junior Chamber International. Developing leaders, creating lasting impact.", "dom_eye": "Take action"}, "ar": {"years": "سنة", "d1": "الفرد", "d1t": "تكوين وإرشاد وتطوير شخصي للأعضاء.", "d2": "المجتمع", "d2t": "مشاريع مواطنية ذات أثر مستدام في خدمة جندوبة.", "d3": "العالمية", "d3t": "شبكة تضم أكثر من 100 دولة ومؤتمرات وتبادل خبرات.", "d4": "الأعمال", "d4t": "ريادة الأعمال والتشبيك والفرص الاقتصادية.", "all": "الكل", "debuts": "البدايات", "rayonnement": "الإشعاع", "archives": "الأرشيف الحديث", "a50": "50 سنة", "tree": "شجرة الرؤساء", "tree_sub": "الرئاسات المعروفة للغرفة الفتية العالمية بجندوبة.", "cur": "الرئيس الحالي", "ex": "رئاسة سابقة", "world": "الرئيس العالمي للغرفة الفتية العالمية سنة 1986", "foot": "منظمة محلية عضو في الغرفة الفتية العالمية. نكوّن القادة ونصنع أثرًا مستدامًا.", "dom_eye": "المبادرة"}}).forEach(([l,d])=>Object.assign(I18N[l],d));
+let lang=(localStorage.getItem('jci_lang')||'fr');
+const T=k=>(I18N[lang]&&I18N[lang][k])||I18N.fr[k]||k;
+
+/* ---------- role helpers ---------- */
+const ROLE_TITLES={owner:{fr:"Fondateur du site",en:"Site Owner",ar:"مؤسس الموقع"},president:{fr:"Président·e",en:"President",ar:"الرئيس"},
+ vice_president:{fr:"Vice-Président·e",en:"Vice-President",ar:"نائب الرئيس"},secretary_general:{fr:"Secrétaire Général·e",en:"Secretary General",ar:"الكاتب العام"},
+ treasurer:{fr:"Trésorier·ère",en:"Treasurer",ar:"أمين المال"},bureau_member:{fr:"Membre du bureau",en:"Board member",ar:"عضو المكتب"},
+ member:{fr:"Membre",en:"Member",ar:"عضو"},pending:{fr:"En attente",en:"Pending",ar:"في الانتظار"}};
+const roleTitle=r=>(ROLE_TITLES[r]&&(ROLE_TITLES[r][lang]||ROLE_TITLES[r].fr))||r;
+const BUREAU_ROLES=['president','vice_president','secretary_general','treasurer','bureau_member'];
+const isOwner=u=>u&&(u.owner===true||u.role==='owner');
+const isAdmin=u=>u&&(isOwner(u)||u.role==='president');
+const canPost=u=>u&&(isOwner(u)||BUREAU_ROLES.includes(u.role));
+
+/* ---------- seed ---------- */
+function seed(){
+ const m=(id,fn,ln,role,email,phone,bio,joined)=>({id,firstName:fn,lastName:ln,role,email,phone,bio,photo:null,
+   color:palette(id),joinedYear:joined,status:'active',linkedin:'',facebook:''});
+ const members=[
+  {...m('u_vppr','Hermi','Mouhib','vice_president','','','',''),owner:true},
+  m('u_pres','Ikbel','Karim','president','','','',''),
+  m('u_vpfd','Mamoun','Mejri','vice_president','','','',''),
+  m('u_sg','Wala','Torkhani','secretary_general','','','',''),
+  m('u_tr','Eya','Amri','treasurer','','','',''),
+  m('u_m1','Membre','Exemple A','member','membre.a@exemple.tn','','',2027),
+  m('u_m2','Membre','Exemple B','member','membre.b@exemple.tn','','',2027)
+ ];
+ const pending=[{...m('u_p1','Candidat','Exemple','member','candidat@exemple.tn','','',2027),status:'pending'}];
+ const mandates=[
+  {year:2027,presidentId:'u_pres',board:[
+    {id:'u_pres',role:'president'},
+    {id:'u_vpfd',role:'vice_president',title:'Vice-Président · FD'},
+    {id:'u_vppr',role:'vice_president',title:'Vice-Président · PR'},
+    {id:'u_sg',role:'secretary_general'},
+    {id:'u_tr',role:'treasurer',title:'Trésorière'}
+  ]}
+ ];
+ const past=[];
+ const posts=[
+  {id:'p1',type:'event',title:'Formation en Personal Branding',cat:'Formation',body:"Formation animée par Mohamed Gattoussi et Emna Soltani, organisée avec JCI Bousalem, JCI Fernana et JCI UJ-Jendouba.",location:'CSR Coworking Space',eventDate:'2026-11-01',imgId:'g8',date:'2026-11-01'},
+  {id:'p2',type:'event',title:'Trail Aïn Draham – Bni Mtir',cat:'Action',body:"La JCI Jendouba a reçu un trophée lors de la 5e édition du trail, organisée par le Club Athlétisme Jendouba.",location:'Aïn Draham',eventDate:'2026-04-19',imgId:'g9',fy:'56%',date:'2026-04-19'},
+  {id:'p3',type:'announcement',title:'Convention avec l’Université de Jendouba',cat:'Partenariat',body:"L’Université de Jendouba et la JCI ont signé une convention pour développer l’esprit d’initiative et le leadership chez les étudiants.",date:'2026-03-24'}
+ ];
+ const notifs=[
+  {id:'n2',title:'Bienvenue sur la plateforme JCI Jendouba',body:'Complétez votre profil et ajoutez votre photo depuis « Mon profil ».',fromId:'u_vppr',target:'all',date:'2026-12-22',readBy:[]}
+ ];
+ const history=[
+  {id:'h1',year:'1977',cat:'debuts',type:'president',title:'La fondation',people:[{name:'Mohamed Al-Mouldi Ayari',linkedin:null}],body:"Mohamed Al-Mouldi Ayari fonde la Jeune Chambre Internationale de Jendouba."},
+  {id:'h2',year:'1978–79',cat:'debuts',type:'president',title:'Les premiers leaders',people:[{name:'Mohamed Moncef Barouni',linkedin:null},{name:'Chérif Lachnani',linkedin:null}],body:"Mohamed Moncef Barouni, puis Chérif Lachnani, poursuivent la construction du chapitre."},
+  {id:'h3',year:'1982–83',cat:'debuts',type:'president',title:'Une organisation qui grandit',people:[{name:'Mahmoud El-Barouni',linkedin:null},{name:'Mohamed Mongi Hajji',linkedin:null}],body:"Mahmoud El-Barouni puis Mohamed Mongi Hajji se succèdent à la présidence du chapitre."},
+  {id:'h4',year:'1986',cat:'rayonnement',type:'milestone',highlight:true,title:'De Jendouba à la scène mondiale',people:[{name:'Mohamed Moncef Barouni',linkedin:null}],body:"Mohamed Moncef Barouni devient Président Mondial de la JCI — le premier Africain à occuper cette fonction."},
+  {id:'h5',year:'2014',cat:'archives',type:'milestone',title:'Assemblée Générale 2014',people:[],body:"Le chapitre partage les photos de son assemblée générale du 26 janvier."},
+  {id:'h6',year:'2017',cat:'archives',type:'milestone',title:'Assemblée Générale 2017',people:[],body:"Un album de l'AGPP du 22 janvier illustre la vie communautaire du chapitre."},
+  {id:'h7',year:'2019',cat:'archives',type:'milestone',title:'Rencontre de formation 2019',people:[],body:"Une rencontre de formation « Communiquons pour un avenir meilleur » se tient à Aïn Draham."},
+  {id:'h8',year:'2027',cat:'50ans',type:'milestone',highlight:true,title:'50 ans, un nouveau chapitre',people:[{name:'Ikbel Karim',linkedin:null}],body:"Un demi-siècle d'engagement : honorer l'histoire du chapitre et inspirer les générations futures."}
+ ];
+ const gallery=(MEDIA.photos||[]).map(p=>({id:p.id,label:p.label,cat:p.cat,hero:!!p.hero,srcId:p.id}));
+ return {members,pending,mandates,past,posts,notifs,history,gallery};
+}
+function palette(s){const c=['#0077B6','#2A8C8C','#3B3A8F','#00608F','#231D52'];let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return c[h%c.length];}
+
+/* ---------- state ---------- */
+let DB, session;
+function load(){
+ try{const raw=localStorage.getItem(KEY);if(raw){const o=JSON.parse(raw);DB=o.DB;session=o.session||{userId:null};return;}}catch(e){}
+ DB=seed();session={userId:null};
+ // carry over what was added by hand in the previous version
+ try{const o=JSON.parse(localStorage.getItem(OLD_KEY)||'null');if(o&&o.DB){const d=o.DB;
+  (d.gallery||[]).filter(g=>g.src).forEach(g=>DB.gallery.push({...g,label:E(g.label)}));
+  (d.history||[]).filter(h=>/^h_/.test(h.id)).forEach(h=>DB.history.push({...h,year:E(h.year),title:E(h.title),body:E(h.body),people:(h.people||[]).map(p=>({name:E(p.name),linkedin:safeUrl(p.linkedin)}))}));
+  (d.posts||[]).filter(p=>/^p_/.test(p.id)).forEach(p=>DB.posts.unshift({...p,title:E(p.title),body:E(p.body),cat:E(p.cat),location:E(p.location)}));
+  (d.members||[]).forEach(o=>{const n=DB.members.find(x=>x.id===o.id);if(n&&o.photo)n.photo=o.photo;});
+  sortHistory();}}catch(e){}
+ if(save())try{localStorage.removeItem(OLD_KEY)}catch(e){}
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({DB,session}));return true;}catch(e){return false;}}
+function sortHistory(){DB.history.sort((a,b)=>(parseInt(a.year)||0)-(parseInt(b.year)||0));}
+function shrink(file,max,cb){const u=URL.createObjectURL(file),i=new Image();i.onload=()=>{const k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);cb(c.toDataURL('image/jpeg',.78));};i.onerror=()=>toast('Image illisible. Essayez en JPG ou PNG.','err');i.src=u;}
+const FULL='Mémoire de la démo pleine : supprimez une photo puis réessayez.';
+function reset(){localStorage.removeItem(KEY);load();go(location.hash||'#home');toast('Données de démo réinitialisées','ok');}
+const allPeople=()=>[...DB.members,...DB.pending];
+let byId=id=>allPeople().find(p=>p.id===id)||null;
+const me=()=>session.userId?byId(session.userId):null;
+
+/* ---------- avatar ---------- */
+function avatar(p,size=48){
+ if(!p)return `<div style="width:${size}px;height:${size}px;border-radius:inherit;background:#ccc"></div>`;
+ if(p.photo)return `<img src="${p.photo}" style="width:${size}px;height:${size}px;object-fit:cover;display:block">`;
+ const ini=((p.firstName||'?')[0]+(p.lastName||'')[0]||'').toUpperCase();
+ const c=palette((p.firstName||'')+(p.lastName||''));
+ return `<div style="width:${size}px;height:${size}px;display:grid;place-items:center;background:linear-gradient(135deg,${c},${shade(c)});color:#fff;font-weight:800;font-size:${size*0.36}px;border-radius:inherit">${ini}</div>`;
+}
+function shade(hex){const n=parseInt(hex.slice(1),16);let r=(n>>16)+18,g=((n>>8)&255)-10,b=(n&255)+28;const cl=x=>Math.max(0,Math.min(255,x));return '#'+[cl(r),cl(g),cl(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+const fullName=p=>p?`${p.firstName} ${p.lastName}`:'—';
+const COVERS=['linear-gradient(135deg,#1E6FE0,#2BC4E6)','linear-gradient(135deg,#7C5CFC,#3D8BFF)','linear-gradient(135deg,#F6B733,#F79009)','linear-gradient(135deg,#0EA5A5,#2BC4E6)','linear-gradient(135deg,#EC4899,#7C5CFC)'];
+const COVER_EM=['🎓','📣','🎤','🤝','🎒'];
+const IC_MISSION='<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>';
+const IC_VISION='<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>';
+const HCATS={all:'Tout',debuts:'Les débuts',rayonnement:'Rayonnement',archives:'Archives récentes','50ans':'50 ans'};
+const PARTNERS=[
+ {name:'JCI International',sub:'Réseau mondial',c:'#0077B6',mk:'JCI'},
+ {name:'JCI Tunisie',sub:'Organisation nationale',c:'#231D52',mk:'JCI'},
+ {name:'Université de Jendouba',sub:'Partenaire académique',c:'#2A8C8C',mk:'UJ'},
+];
+function partnerTiles(){return PARTNERS.map((p,i)=>`<div class="pt ${p.ph?'ph':''} reveal" style="transition-delay:${i*50}ms">${p.ph?`<div class="mark" style="background:linear-gradient(135deg,#c3cddf,#9fb0cc)">+</div>`:`<div class="mark" style="background:linear-gradient(135deg,${p.c},${shade(p.c)})">${p.mk}</div>`}<b>${p.name}</b><small>${p.sub}</small></div>`).join('');}
+
+const TR={"Tableau de bord": ["Dashboard", "لوحة القيادة"], "Accueil": ["Home", "الرئيسية"], "Publier": ["Publish", "نشر"], "Notifications": ["Notifications", "الإشعارات"], "Mon profil": ["My profile", "ملفي"], "Membres": ["Members", "الأعضاء"], "Notifier": ["Notify", "إشعار"], "Bureau & Passation": ["Board & handover", "المكتب والتسليم"], "Histoire": ["History", "التاريخ"], "Galerie": ["Gallery", "معرض الصور"], "Administration": ["Administration", "الإدارة"], "Voir le site public": ["View public site", "عرض الموقع"], "Publier une actualité": ["Publish news", "نشر خبر"], "Modifier la publication": ["Edit post", "تعديل المنشور"], "Gestion des membres": ["Manage members", "إدارة الأعضاء"], "Envoyer une notification": ["Send a notification", "إرسال إشعار"], "Histoire & présidents": ["History & presidents", "التاريخ والرؤساء"], "Galerie — Nos actions": ["Gallery — Our actions", "المعرض — أنشطتنا"], "Créez un événement ou une annonce visible sur le site.": ["Create an event or announcement shown on the site.", "أنشئ فعالية أو إعلانًا يظهر على الموقع."], "Vos messages et alertes du bureau.": ["Your messages and alerts from the board.", "رسائلك وتنبيهات المكتب."], "Vos informations et votre photo publique.": ["Your details and public photo.", "معلوماتك وصورتك العامة."], "Validez, promouvez ou retirez des membres.": ["Approve, promote or remove members.", "قبول الأعضاء أو ترقيتهم أو حذفهم."], "Adressez un message aux membres de votre choix.": ["Message the members you choose.", "راسل الأعضاء الذين تختارهم."], "Composez le bureau et transmettez la présidence.": ["View the board and hand over the presidency.", "اطّلع على المكتب وسلّم الرئاسة."], "Membres actifs": ["Active members", "الأعضاء النشطون"], "Événements": ["Events", "الفعاليات"], "Annonces": ["Announcements", "الإعلانات"], "Dernières publications": ["Latest posts", "آخر المنشورات"], "Vos notifications": ["Your notifications", "إشعاراتك"], "Tout voir": ["See all", "عرض الكل"], "+ Publier": ["+ Publish", "+ نشر"], "Gérer": ["Manage", "إدارة"], "De nouveaux membres attendent votre validation.": ["New members are waiting for your approval.", "أعضاء جدد في انتظار موافقتك."], "Historique": ["History", "السجل"], "Aucune notification": ["No notifications", "لا توجد إشعارات"], "Aucune notification pour le moment": ["No notifications yet", "لا توجد إشعارات حاليًا"], "Type de publication": ["Post type", "نوع المنشور"], "Événement": ["Event", "فعالية"], "Annonce": ["Announcement", "إعلان"], "Titre": ["Title", "العنوان"], "Catégorie": ["Category", "الصنف"], "Description": ["Description", "الوصف"], "Photo (optionnel)": ["Photo (optional)", "صورة (اختياري)"], "Date de l'événement": ["Event date", "تاريخ الفعالية"], "Lieu": ["Place", "المكان"], "Aperçu en direct": ["Live preview", "معاينة مباشرة"], "Enregistrer les modifications": ["Save changes", "حفظ التعديلات"], "Annuler": ["Cancel", "إلغاء"], "Notifier tous les membres": ["Notify all members", "إشعار جميع الأعضاء"], "Changer ma photo": ["Change my photo", "تغيير صورتي"], "Mes informations": ["My details", "معلوماتي"], "Prénom": ["First name", "الاسم"], "Nom": ["Last name", "اللقب"], "Email": ["Email", "البريد الإلكتروني"], "Téléphone": ["Phone", "الهاتف"], "Mot de passe": ["Password", "كلمة السر"], "Bio (visible sur le site si vous êtes au bureau)": ["Bio (shown on the site if you are on the board)", "نبذة (تظهر على الموقع إن كنت في المكتب)"], "Afficher sur ma carte du bureau": ["Show on my board card", "إظهار على بطاقتي في المكتب"], "Mon email": ["My email", "بريدي"], "Mon téléphone": ["My phone", "هاتفي"], "Enregistrer": ["Save", "حفظ"], "Compte en attente": ["Account pending", "حساب في الانتظار"], "de validation par le bureau.": ["approval by the board.", "موافقة المكتب."], "Adhésions en attente": ["Pending memberships", "طلبات في الانتظار"], "En attente": ["Pending", "في الانتظار"], "Valider": ["Approve", "قبول"], "Refuser": ["Decline", "رفض"], "Membre": ["Member", "عضو"], "Rôle": ["Role", "الدور"], "Depuis": ["Since", "منذ"], "Via la passation": ["Through handover", "عبر التسليم"], "Propriétaire": ["Owner", "المالك"], "Destinataires": ["Recipients", "المستلمون"], "Tous": ["Everyone", "الجميع"], "Bureau": ["Board", "المكتب"], "Vous": ["You", "أنت"], "Sélection": ["Selection", "اختيار"], "Choisir des membres": ["Choose members", "اختر الأعضاء"], "Message": ["Message", "الرسالة"], "Envoyer la notification": ["Send notification", "إرسال الإشعار"], "Notifications envoyées": ["Sent notifications", "الإشعارات المرسلة"], "Rien envoyé pour le moment": ["Nothing sent yet", "لم يُرسل شيء بعد"], "Passation de la présidence": ["Presidency handover", "تسليم الرئاسة"], "Transmettez vos privilèges de président·e à un·e membre. L’ancien·ne président·e rejoint l’arbre des présidents, et le·la successeur·e obtient tous les droits d’administration.": ["Pass your president rights to a member. The outgoing president joins the presidents tree and the successor gets full admin rights.", "سلّم صلاحيات الرئاسة إلى عضو. ينضم الرئيس السابق إلى شجرة الرؤساء ويحصل الخلف على كل صلاحيات الإدارة."], "Nouveau·elle président·e": ["New president", "الرئيس الجديد"], "— Choisir un membre —": ["— Choose a member —", "— اختر عضوًا —"], "Transmettre la présidence": ["Hand over the presidency", "تسليم الرئاسة"], "Arbre des présidents": ["Presidents tree", "شجرة الرؤساء"], "Confirmer la passation": ["Confirm handover", "تأكيد التسليم"], "Ajouter à l'histoire": ["Add to history", "إضافة إلى التاريخ"], "Modifier l'entrée": ["Edit entry", "تعديل المحطة"], "Chaque entrée apparaît sur la page publique « Notre histoire ».": ["Every entry appears on the public \"Our history\" page.", "تظهر كل محطة في صفحة «تاريخنا»."], "Année": ["Year", "السنة"], "Type": ["Type", "النوع"], "Présidence": ["Presidency", "رئاسة"], "Président·e·s, un par ligne": ["Presidents, one per line", "الرؤساء، واحد في كل سطر"], "Entrées": ["Entries", "المحطات"], "Voir la page": ["View page", "عرض الصفحة"], "Ajouter une photo": ["Add a photo", "إضافة صورة"], "Elle apparaît dans « Nos actions ». Coche l'option hero pour l'afficher aussi en fond d'accueil.": ["It appears in \"Our actions\". Tick the box to show it in the home slideshow too.", "تظهر في «أنشطتنا». فعّل الخيار لإظهارها أيضًا في خلفية الصفحة الرئيسية."], "Photo": ["Photo", "الصورة"], "Photos": ["Photos", "الصور"], "Libellé": ["Label", "التعليق"], "Afficher aussi dans le diaporama d'accueil": ["Also show in the home slideshow", "إظهار أيضًا في عرض الصفحة الرئيسية"], "Ajouter la photo": ["Add photo", "إضافة الصورة"], "Voir la galerie": ["View gallery", "عرض المعرض"], "À compléter": ["To complete", "للاستكمال"], "Votre profil": ["Your profile", "ملفك"], "Compléter mon profil": ["Complete my profile", "استكمال ملفي"], "Cartes du bureau sans photo ou sans contact": ["Board cards missing a photo or contact", "بطاقات المكتب بلا صورة أو وسيلة اتصال"], "photo": ["photo", "صورة"], "contact": ["contact", "وسيلة اتصال"], "bio": ["bio", "نبذة"], "téléphone": ["phone", "هاتف"], "Rejoignez le mouvement.": ["Join the movement.", "انضم إلى الحركة."], "Content de vous revoir.": ["Good to see you again.", "سعداء بعودتك."], "Créez votre compte membre, complétez votre profil et accédez à l’espace privé de la JCI Jendouba.": ["Create your member account, complete your profile and enter JCI Jendouba's member area.", "أنشئ حسابك وأكمل ملفك وادخل فضاء أعضاء الغرفة الفتية بجندوبة."], "Connectez-vous à votre espace membre pour suivre les actualités, vos notifications et le bureau.": ["Sign in to follow news, your notifications and the board.", "سجّل الدخول لمتابعة الأخبار وإشعاراتك والمكتب."], "Créer un compte": ["Create an account", "إنشاء حساب"], "Créer mon compte": ["Create my account", "إنشاء حسابي"], "Se connecter": ["Sign in", "تسجيل الدخول"], "Votre adhésion sera validée par le bureau.": ["The board will approve your membership.", "سيوافق المكتب على عضويتك."], "Accédez à votre espace membre.": ["Enter your member area.", "ادخل إلى فضاء الأعضاء."], "Version de démonstration : le mot de passe n’est pas vérifié. N’utilisez pas un vrai mot de passe.": ["Demo version: the password is not checked. Do not use a real password.", "نسخة تجريبية: لا يتم التحقق من كلمة السر. لا تستعمل كلمة سر حقيقية."], "Mode démo": ["Demo mode", "الوضع التجريبي"], "— essayez chaque rôle en un clic :": ["— try each role in one click:", "— جرّب كل دور بنقرة:"], "Déjà membre ?": ["Already a member?", "عضو بالفعل؟"], "Pas encore de compte ?": ["No account yet?", "ليس لديك حساب؟"], "Président": ["President", "الرئيس"], "Owner (vous)": ["Owner (you)", "المالك (أنت)"], "Toutes": ["All", "الكل"], "Rechercher une actualité": ["Search news", "ابحث في الأخبار"], "Rechercher un membre": ["Search members", "ابحث عن عضو"], "Aucun résultat.": ["No results.", "لا توجد نتائج."], "Retour aux actualités": ["Back to news", "العودة إلى الأخبار"], "Copier le lien": ["Copy link", "نسخ الرابط"], "Ajouter à Google Agenda": ["Add to Google Calendar", "إضافة إلى تقويم Google"], "Je participe": ["I'm in", "سأشارك"], "Annuler ma participation": ["Cancel my registration", "إلغاء مشاركتي"], "Connectez-vous pour participer": ["Sign in to register", "سجّل الدخول للمشاركة"], "Événement terminé": ["Event finished", "انتهت الفعالية"], "Participants": ["Participants", "المشاركون"], "Aucune inscription pour le moment.": ["No registrations yet.", "لا توجد تسجيلات بعد."], "À lire aussi": ["Read also", "اقرأ أيضًا"], "À venir": ["Upcoming", "قريبًا"], "Supprimer ?": ["Delete?", "حذف؟"], "Cette action est définitive.": ["This cannot be undone.", "لا يمكن التراجع عن هذا الإجراء."], "Supprimer": ["Delete", "حذف"], "Formation": ["Training", "تكوين"], "Action": ["Action", "نشاط"], "Partenariat": ["Partnership", "شراكة"], "Héritage": ["Heritage", "إرث"], "Réseau mondial": ["Global network", "شبكة عالمية"], "Organisation nationale": ["National organization", "منظمة وطنية"], "Partenaire académique": ["Academic partner", "شريك أكاديمي"], "Vice-Président · FD": ["Vice-President · FD", "نائب الرئيس · FD"], "Vice-Président · PR": ["Vice-President · PR", "نائب الرئيس · PR"], "Trésorière": ["Treasurer", "أمينة المال"], "Ancien·ne président·e": ["Past president", "رئيس سابق"], "Jeune Chambre Internationale": ["Junior Chamber International", "الغرفة الفتية العالمية"], "Jendouba, Tunisie": ["Jendouba, Tunisia", "جندوبة، تونس"], "© 2027 JCI Jendouba": ["© 2027 JCI Jendouba", "© 2027 JCI Jendouba"], "50 ans de leadership · 1977–2027": ["50 years of leadership · 1977–2027", "50 سنة من القيادة · 1977–2027"], "Collecte de cartables scolaires": ["School bag collection", "جمع محافظ مدرسية"], "JCI Jendouba à un événement de la Zone B": ["JCI Jendouba at a Zone B event", "الغرفة الفتية بجندوبة في فعالية المنطقة B"], "Rassemblement de la Zone B à Jendouba": ["Zone B gathering in Jendouba", "تجمع المنطقة B بجندوبة"], "L'équipe JCI Jendouba": ["The JCI Jendouba team", "فريق الغرفة الفتية بجندوبة"], "Rencontre des membres": ["Members' meeting", "لقاء الأعضاء"], "Remise des attestations de participation": ["Handing out certificates of participation", "تسليم شهادات المشاركة"], "Présentation de la JCI": ["Introducing JCI", "التعريف بالغرفة الفتية العالمية"], "Formation Personal Branding, 1er novembre 2026": ["Personal Branding training, 1 November 2026", "تكوين في Personal Branding، 1 نوفمبر 2026"], "Trail Aïn Draham – Bni Mtir, 5e édition, 19 avril 2026": ["Aïn Draham – Bni Mtir Trail, 5th edition, 19 April 2026", "ترايل عين دراهم – بني مطير، الدورة 5، 19 أفريل 2026"], "Mohamed Moncef Barouni, un pionnier d'exception": ["Mohamed Moncef Barouni, an exceptional pioneer", "محمد المنصف باروني، رائد استثنائي"], "Formation en Personal Branding": ["Personal Branding training", "تكوين في Personal Branding"], "Formation animée par Mohamed Gattoussi et Emna Soltani, organisée avec JCI Bousalem, JCI Fernana et JCI UJ-Jendouba.": ["Training led by Mohamed Gattoussi and Emna Soltani, organized with JCI Bousalem, JCI Fernana and JCI UJ-Jendouba.", "تكوين من تقديم محمد القطوسي وآمنة السلطاني، بالاشتراك مع JCI Bousalem وJCI Fernana وJCI UJ-Jendouba."], "Trail Aïn Draham – Bni Mtir": ["Aïn Draham – Bni Mtir Trail", "ترايل عين دراهم – بني مطير"], "La JCI Jendouba a reçu un trophée lors de la 5e édition du trail, organisée par le Club Athlétisme Jendouba.": ["JCI Jendouba received a trophy at the trail's 5th edition, organized by Club Athlétisme Jendouba.", "تسلّمت الغرفة الفتية بجندوبة درعًا في الدورة الخامسة من الترايل، من تنظيم نادي ألعاب القوى بجندوبة."], "Convention avec l’Université de Jendouba": ["Agreement with the University of Jendouba", "اتفاقية مع جامعة جندوبة"], "L’Université de Jendouba et la JCI ont signé une convention pour développer l’esprit d’initiative et le leadership chez les étudiants.": ["The University of Jendouba and JCI signed an agreement to develop initiative and leadership among students.", "وقّعت جامعة جندوبة والغرفة الفتية العالمية اتفاقية لتنمية روح المبادرة والقيادة لدى الطلبة."], "La fondation": ["The founding", "التأسيس"], "Mohamed Al-Mouldi Ayari fonde la Jeune Chambre Internationale de Jendouba.": ["Mohamed Al-Mouldi Ayari founds JCI Jendouba.", "محمد المولدي العياري يؤسس الغرفة الفتية بجندوبة."], "Les premiers leaders": ["The first leaders", "القادة الأوائل"], "Mohamed Moncef Barouni, puis Chérif Lachnani, poursuivent la construction du chapitre.": ["Mohamed Moncef Barouni, then Chérif Lachnani, keep building the chapter.", "واصل محمد المنصف باروني ثم الشريف لشناني بناء الفرع."], "Une organisation qui grandit": ["A growing organization", "منظمة تنمو"], "Mahmoud El-Barouni puis Mohamed Mongi Hajji se succèdent à la présidence du chapitre.": ["Mahmoud El-Barouni, then Mohamed Mongi Hajji, lead the chapter in turn.", "تداول على رئاسة الفرع محمود الباروني ثم محمد المنجي حاجي."], "De Jendouba à la scène mondiale": ["From Jendouba to the world stage", "من جندوبة إلى الساحة العالمية"], "Mohamed Moncef Barouni devient Président Mondial de la JCI — le premier Africain à occuper cette fonction.": ["Mohamed Moncef Barouni becomes JCI World President, the first African in the role.", "محمد المنصف باروني يصبح الرئيس العالمي للغرفة الفتية العالمية، أول إفريقي في هذا المنصب."], "Assemblée Générale 2014": ["General Assembly 2014", "الجلسة العامة 2014"], "Le chapitre partage les photos de son assemblée générale du 26 janvier.": ["The chapter shares photos of its general assembly of 26 January.", "نشر الفرع صور جلسته العامة ليوم 26 جانفي."], "Assemblée Générale 2017": ["General Assembly 2017", "الجلسة العامة 2017"], "Un album de l'AGPP du 22 janvier illustre la vie communautaire du chapitre.": ["An album of the 22 January assembly shows the chapter's community life.", "ألبوم جلسة 22 جانفي يعكس حياة الفرع."], "Rencontre de formation 2019": ["Training meeting 2019", "لقاء تكويني 2019"], "Une rencontre de formation « Communiquons pour un avenir meilleur » se tient à Aïn Draham.": ["A training meeting, \"Communiquons pour un avenir meilleur\", is held in Aïn Draham.", "لقاء تكويني بعنوان «لنتواصل من أجل مستقبل أفضل» بعين دراهم."], "50 ans, un nouveau chapitre": ["50 years, a new chapter", "50 سنة، فصل جديد"], "Un demi-siècle d'engagement : honorer l'histoire du chapitre et inspirer les générations futures.": ["Half a century of commitment: honoring the chapter's history and inspiring future generations.", "نصف قرن من الالتزام: تكريم تاريخ الفرع وإلهام الأجيال القادمة."]};
+Object.assign(TR,{"Les débuts": ["The beginnings", "البدايات"], "Rayonnement": ["World stage", "الإشعاع"], "Archives récentes": ["Recent archives", "الأرشيف الحديث"], "50 ans": ["50 years", "50 سنة"], "Titre de la publication": ["Post title", "عنوان المنشور"], "La description apparaît ici.": ["The description appears here.", "يظهر الوصف هنا."], "Complétez votre profil et ajoutez votre photo depuis « Mon profil ».": ["Complete your profile and add your photo from \"My profile\".", "أكمل ملفك وأضف صورتك من «ملفي»."], "Bienvenue sur la plateforme JCI Jendouba": ["Welcome to the JCI Jendouba platform", "مرحبًا بك في منصة الغرفة الفتية بجندوبة"], "Alimentez la page « Notre histoire » : président·e·s, années et jalons.": ["Fill the \"Our history\" page: presidents, years and milestones.", "أثرِ صفحة «تاريخنا»: الرؤساء والسنوات والمحطات."], "Gérez les photos de « Nos actions » et le diaporama de la page d'accueil.": ["Manage the \"Our actions\" photos and the home slideshow.", "أدر صور «أنشطتنا» وعرض الصفحة الرئيسية."], "Accès propriétaire — contrôle total de la plateforme.": ["Owner access: full control of the platform.", "صلاحيات المالك: تحكم كامل في المنصة."], "Événement · diaporama": ["Event · slideshow", "فعالية · عرض الصور"], "Action · diaporama": ["Action · slideshow", "نشاط · عرض الصور"], "Publication en ligne !": ["Post is live!", "تم النشر!"], "Publication supprimée": ["Post deleted", "تم حذف المنشور"], "Photo ajoutée": ["Photo added", "أُضيفت الصورة"], "Photo mise à jour": ["Photo updated", "تم تحديث الصورة"], "Profil enregistré": ["Profile saved", "تم حفظ الملف"], "Université de Jendouba": ["University of Jendouba", "جامعة جندوبة"]});
+const TRX=[[/^Bonjour (.+), voici l’activité de la JCI Jendouba\.$/,'Hello $1, here is what is happening at JCI Jendouba.','مرحبًا $1، هذا نشاط الغرفة الفتية بجندوبة.'],[/^(\d+) adhésion\(s\) en attente$/,'$1 pending membership(s)','$1 طلب عضوية في الانتظار'],[/^Bureau exécutif (\d+)$/,'Executive board $1','المكتب التنفيذي $1']];
+function tr(t){if(lang==='fr'||!t)return t;const m=String(t).match(/^([\s✓✕]*)([\s\S]*?)((?: →| ✓| \(\d+\)|\s)*)$/),x=TR[m[2]];if(x)return m[1]+x[lang==='en'?0:1]+m[3];for(const q of TRX)if(q[0].test(m[2]))return m[1]+m[2].replace(q[0],q[lang==='en'?1:2])+m[3];return t;}
+function trWalk(root){if(lang==='fr'||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const v=tr(n.nodeValue);if(v!==n.nodeValue){const o=n.parentNode;if(o.tagName==='OPTION'&&!o.hasAttribute('value'))o.setAttribute('value',n.nodeValue.trim());if(o.tagName!=='TEXTAREA')n.nodeValue=v;}}
+ root.querySelectorAll('[placeholder],[title],[aria-label]').forEach(e=>['placeholder','title','aria-label'].forEach(a=>{if(e.hasAttribute(a))e.setAttribute(a,tr(e.getAttribute(a)));}));}
+/* ---------- toast & modal ---------- */
+function toast(msg,kind=''){const t=document.createElement('div');t.className='toast '+kind;t.innerHTML=(kind==='ok'?'✓ ':kind==='err'?'✕ ':'')+tr(msg);$('#toast').appendChild(t);requestAnimationFrame(()=>t.classList.add('in'));setTimeout(()=>{t.classList.remove('in');setTimeout(()=>t.remove(),300);},2600);}
+function modal(html){$('#modal').innerHTML=html;trWalk($('#modal'));$('#modalBg').classList.add('show');const b=$('#modal').querySelector('button,a,input');if(b)b.focus();}
+function askDel(code){modal(`<h3>Supprimer ?</h3><p class="muted" style="margin:10px 0 20px">Cette action est définitive.</p><div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn btn-ghost btn-sm" onclick="closeModal()">Annuler</button><button class="btn btn-p btn-sm" style="background:var(--bad)" onclick="closeModal();${code}">Supprimer</button></div>`);}
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeLb();}if($('#lb')){if(e.key==='ArrowLeft')lbGo(-1);if(e.key==='ArrowRight')lbGo(1);}});
+function closeModal(){$('#modalBg').classList.remove('show');}
+$('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')closeModal();});
+
+/* ---------- date fmt ---------- */
+const MONTHS={fr:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],ar:['جانفي','فيفري','مارس','أفريل','ماي','جوان','جويلية','أوت','سبتمبر','أكتوبر','نوفمبر','ديسمبر']};
+function fmtDate(s){if(!s)return'';const[y,mo,d]=s.split('-').map(Number);return `${d} ${(MONTHS[lang]||MONTHS.fr)[mo-1]} ${y}`;}
+
+/* ================= NAV ================= */
+function renderNav(){
+ const u=me();const solid=window.scrollY>40||!document.body.classList.contains('home');
+ const links=[['#home','nav_home'],['#history','hist_title'],['#bureau','nav_bureau'],['#actions','nav_gallery'],['#news','nav_news'],['#join','nav_join']];
+ $('#nav').className=solid?'solid':'';
+ $('#nav').innerHTML=`<div class="wrap">
+   <a href="#home" class="brand" aria-label="JCI Jendouba">${brandLogo(!solid,32)}</a>
+   <div class="navlinks">${links.map(([h,k])=>`<a class="nlink" href="${h}">${T(k)}</a>`).join('')}</div>
+   <div class="navright">
+     <div class="lang">${['fr','en','ar'].map(l=>`<button class="${l===lang?'on':''}" onclick="setLang('${l}')">${l.toUpperCase()}</button>`).join('')}</div>
+     ${u?`<a class="btn btn-ghost btn-sm" href="#app-dash">${T('dashboard')}</a>`
+        :`<a class="btn btn-ghost btn-sm" href="#login">${T('login')}</a>`}
+     ${u?`<a class="btn btn-p btn-sm" href="#app-dash">${avatarInline(u)}</a>`
+        :`<a class="btn btn-p btn-sm" href="#join">${T('nav_join')}</a>`}
+   </div>
+   <button class="burger" aria-label="Menu" onclick="mobileMenu()"><span></span></button>
+ </div>`;
+}
+function avatarInline(u){return `<span style="width:22px;height:22px;border-radius:6px;overflow:hidden;display:inline-block;margin-inline-end:-6px">${avatar(u,22)}</span> ${u.firstName}`;}
+function logoSVG(){return `<svg class="logo" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="13" fill="url(#lg)"/><path d="M24 11l10 5.8v11.6L24 34l-10-5.6V16.8L24 11z" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 20v9m0-9l-6-3.4M24 20l6-3.4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="29.5" r="2.4" fill="#F6B733"/><defs><linearGradient id="lg" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#1E6FE0"/><stop offset="1" stop-color="#2BC4E6"/></linearGradient></defs></svg>`;}
+function setLang(l){lang=l;localStorage.setItem('jci_lang',l);document.documentElement.lang=l;document.body.classList.toggle('rtl',l==='ar');go(location.hash||'#home');}
+function mobileMenu(){const u=me();const links=[['#home','nav_home'],['#history','hist_title'],['#bureau','nav_bureau'],['#actions','nav_gallery'],['#news','nav_news'],['#join','nav_join'],[u?'#app-dash':'#login',u?'dashboard':'login']];
+ modal(`<h3 style="margin-bottom:16px">Menu</h3>${links.map(([h,k])=>`<a href="${h}" onclick="closeModal()" class="snav" style="color:var(--ink)">${T(k)}</a>`).join('')}
+ <div class="lang" style="background:var(--bg);margin-top:14px;justify-content:center">${['fr','en','ar'].map(l=>`<button class="${l===lang?'on':''}" style="color:var(--muted)" onclick="setLang('${l}');closeModal()">${l.toUpperCase()}</button>`).join('')}</div>`);}
+
+/* ================= PUBLIC VIEWS ================= */
+function viewHome(){
+ const posts=DB.posts.slice(0,3);
+ const cur=DB.mandates.find(x=>x.year===CUR_YEAR);
+ return `
+ <section class="hero">
+  <div class="mesh"></div>
+  <div class="heroslides" id="heroslides"></div>
+  <div class="heroveil"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill" style="background:rgba(255,255,255,.12);color:#fff">${T('hero_tag')}</span>
+      <h1>${T('hero_h1a')} <span class="grad">${T('hero_h1b')}</span></h1>
+      <p class="lead">${T('hero_p')}</p>
+      <div class="cta">
+        <a class="btn btn-g" href="#join">${T('hero_cta1')} →</a>
+        <a class="btn btn-o" href="#about">${T('hero_cta2')}</a>
+      </div>
+      <div class="trust">
+        <div class="t"><b>1977</b><span>${T('s_1977')}</span></div>
+        <div class="t"><b>18–40</b><span>${T('s_age')}</span></div>
+        <div class="t"><b data-count="4">4</b><span>${T('s_dom')}</span></div>
+        <div class="t"><b data-count="100">100+</b><span>${T('s_pays')}</span></div>
+      </div>
+    </div>
+    <div class="heroCard">
+      <div class="badge50"><b>50</b><span>${T('years')} · 2027</span></div>
+      <div class="glassCard">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px"><b style="font-size:14px">${T('nav_news')}</b></div>
+        ${DB.posts.slice(0,3).map(p=>`<a class="miniPost" href="#post-${slug(p.id)}"><div class="ic">${postThumb(p)}</div><div><h5>${p.title}</h5><small>${fmtDate(p.date)}</small></div></a>`).join('')}
+      </div>
+    </div>
+  </div>
+ </section>
+
+ <section class="sec mvband" id="mission" style="padding:64px 0"><div class="wrap">
+   <div class="sec-head reveal" style="margin-bottom:38px"><span class="eyebrow">Jeune Chambre Internationale</span><h2>${T('mv_title')}</h2></div>
+   <div class="mvgrid">
+     <div class="mv reveal">
+       <div class="ic" style="color:var(--blue)">${IC_MISSION}</div>
+       <span class="mvlabel">${T('mission_label')}</span>
+       <p class="q">${T('mission_txt')}</p>
+       ${lang!=='en'?`<p class="orig">“To provide leadership development opportunities that empower young people to create positive change.”</p>`:''}
+     </div>
+     <div class="mvsep"></div>
+     <div class="mv mv-v reveal" style="transition-delay:90ms">
+       <div class="ic" style="color:var(--gold)">${IC_VISION}</div>
+       <span class="mvlabel" style="color:var(--gold)">${T('vision_label')}</span>
+       <p class="q">${T('vision_txt')}</p>
+       ${lang!=='en'?`<p class="orig">“To be the foremost global network of young leaders.”</p>`:''}
+     </div>
+   </div>
+ </div></section>
+
+ <section class="sec" id="about"><div class="wrap">
+   <div class="sec-head reveal"><span class="eyebrow">${T('dom_eye')}</span><h2>${T('dom_title')}</h2><p>${T('dom_sub')}</p></div>
+   <div class="grid4">
+     ${[['profile','d1'],['members','d2'],['site','d3'],['brief','d4']].map((d,i)=>`
+       <div class="card domain reveal" style="transition-delay:${i*80}ms"><div class="ic">${ico(d[0],26)}</div><h3>${T(d[1])}</h3><p>${T(d[1]+'t')}</p></div>`).join('')}
+   </div>
+ </div></section>
+
+ <section class="wrap reveal" style="padding:10px 24px 60px">
+   <div class="pride"><div class="in">
+     <div class="pic"><img src="${MEDIA.barouni}" alt="Portrait illustré de Mohamed Moncef Barouni" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+     <div>
+       <div class="yr">${T('pride_yr')}</div>
+       <h2 style="margin:8px 0">${T('pride_name')}</h2>
+       <div style="color:var(--gold2);font-weight:700;margin-bottom:12px">${T('pride_role')}</div>
+       <p style="color:rgba(255,255,255,.85);max-width:640px">${T('pride_p')}</p>
+     </div>
+   </div></div>
+   <a class="miles" href="#history">${['1977','1978','1986','2027'].map(y=>DB.history.find(h=>String(h.year).startsWith(y))).filter(Boolean).map(h=>`<span><b>${h.year}</b><i>${h.title}</i></span>`).join('')}</a>
+ </section>
+
+ <section class="sec" id="news" style="background:#fff"><div class="wrap">
+   <div class="sec-head reveal"><span class="eyebrow">${T('nav_news')}</span><h2>${T('news_title')}</h2><p>${T('news_sub')}</p></div>
+   <div class="grid3">${posts.map((p,i)=>postCard(p,i)).join('')}</div>
+   <div style="text-align:center;margin-top:36px"><a class="btn btn-ghost" href="#news-all">${T('news_all')} →</a></div>
+ </div></section>
+
+ <section class="sec" id="bureau"><div class="wrap">
+   <div class="sec-head reveal"><span class="eyebrow">JCI Jendouba</span><h2>${T('bureau_title')} ${CUR_YEAR}</h2><p>${T('bureau_sub')}</p></div>
+   <div class="bureauGrid">${bureauCards(cur)}</div>
+   <div style="text-align:center;margin-top:36px"><a class="btn btn-ghost" href="#bureau-all">${T('bureau_all')} →</a></div>
+ </div></section>
+
+ <section class="sec" id="actions"><div class="wrap">
+   <div class="sec-head reveal"><span class="eyebrow">${T('act_eyebrow')}</span><h2>${T('act_title')}</h2><p>${T('act_sub')}</p></div>
+   <div class="filters" id="galF" style="margin-bottom:26px"><button class="fchip on" onclick="galPick(this,'')">Toutes</button>${[...new Set((DB.gallery||[]).map(g=>g.cat))].map(c=>`<button class="fchip" data-c="${c}" onclick="galPick(this,this.dataset.c)">${c}</button>`).join('')}</div>
+   <div class="galrow" id="galrow" tabindex="0" onkeydown="galKey(event)">${(DB.gallery||[]).map(galCard).join('')}</div>
+   <div class="galnav"><button onclick="galScroll(-1)" aria-label="Précédent">${ico('prev')}</button><button onclick="galScroll(1)" aria-label="Suivant">${ico('next')}</button></div>
+ </div></section>
+
+ <section class="sec" id="partners" style="background:#fff"><div class="wrap">
+   <div class="sec-head reveal"><span class="eyebrow">JCI Jendouba</span><h2>${T('partners_title')}</h2><p>${T('partners_sub')}</p></div>
+   <div class="partners">${partnerTiles()}</div>
+ </div></section>
+
+ <section class="sec"><div class="wrap reveal">
+   <div class="pride" style="background:linear-gradient(130deg,var(--blue),var(--navy2));text-align:center">
+     <div style="position:relative;z-index:2;max-width:620px;margin:0 auto">
+       <h2 style="font-size:34px">${T('join_title')}</h2>
+       <p style="color:rgba(255,255,255,.88);margin:14px 0 26px">${T('join_sub')}</p>
+       <a class="btn btn-g" href="#join">${T('join_btn')} →</a>
+     </div>
+   </div>
+ </div></section>
+ ${footer()}`;
+}
+const postImg=p=>p.img||MEDIA_MAP[p.imgId]||'';
+const postThumb=p=>postImg(p)?`<img src="${postImg(p)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block">`:ico(p.type==='event'?'cal':'broadcast');
+function postCard(p,i){const a=p.authorId?byId(p.authorId):null,im=postImg(p);return `<article class="card postCard reveal" style="transition-delay:${i*70}ms">
+  <a class="cover" ${p.id?`href="#post-${slug(p.id)}"`:''} tabindex="-1" aria-hidden="true" style="background:linear-gradient(135deg,var(--blue),var(--navy2))">${im?`<img src="${im}" alt="" loading="lazy" ${p.fy?`style="--fy:${p.fy}"`:''}>`:ico(p.type==='event'?'cal':'broadcast',44)}${isNext(p)?'<span class="soon">À venir</span>':''}</a>
+  <div class="body">
+    <div class="meta"><span class="tag ${p.type==='event'?'ev':'an'}">${p.cat}</span><span>${fmtDate(p.date)}</span></div>
+    <h3>${p.id?`<a href="#post-${slug(p.id)}">${p.title}</a>`:p.title}</h3><p class="clamp">${p.body}</p>
+    ${p.eventDate||p.location?`<div class="meta">${p.eventDate?ico('cal',15)+fmtDate(p.eventDate):''}${p.location?ico('pin',15)+p.location:''}</div>`:''}
+    <div class="auth">${a?`<span style="width:26px;height:26px;border-radius:7px;overflow:hidden;display:inline-block">${avatar(a,26)}</span>${fullName(a)} · <span class="muted">${roleTitle(a.role)}</span>`:'JCI Jendouba'}</div>
+  </div></article>`;}
+function contacts(p){const c=[p.email&&p.showEmail?['mailto:'+p.email,'mail','Email']:0,p.linkedin?[p.linkedin,'link','LinkedIn']:0,p.facebook?[p.facebook,'site','Facebook']:0,p.phone&&p.showPhone?['tel:'+p.phone,'phone',p.phone]:0].filter(Boolean);
+ return c.length?`<div class="soc">${c.map(([h,i,t])=>`<a href="${h}" ${/^http/.test(h)?'target="_blank" rel="noopener"':''} title="${t}" aria-label="${t}">${ico(i,16)}</a>`).join('')}</div>`:'';}
+const BOARD_RANK={president:0,vice_president:1,secretary_general:2,treasurer:3,bureau_member:4};
+function bureauCards(mandate){
+ if(!mandate||!mandate.board)return'';
+ const list=[...mandate.board].sort((a,b)=>(BOARD_RANK[a.role]??9)-(BOARD_RANK[b.role]??9));
+ return list.map((slot,i)=>{const p=byId(slot.id);if(!p)return'';return `<div class="card bcard reveal" style="transition-delay:${i*60}ms">
+   <div class="av">${avatar(p,92)}</div><h4>${fullName(p)}</h4>
+   <div class="role">${slot.title||roleTitle(slot.role)}</div>
+   ${contacts(p)}
+ </div>`;}).join('');
+}
+const slug=id=>id.replace(/_/g,'-');
+const isNext=p=>p.type==='event'&&p.eventDate&&p.eventDate>=today();
+const canEdit=(u,p)=>u&&(isAdmin(u)||(canPost(u)&&p.authorId===u.id));
+const norm=t=>dec(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function dec(t){const x=document.createElement('textarea');x.innerHTML=t||'';return x.value;}
+let newsCat='',newsQ='';
+function newsList(){const q=norm(newsQ),l=DB.posts.filter(p=>(!newsCat||p.cat===newsCat)&&(!q||norm(p.title+' '+p.body+' '+tr(dec(p.title))+' '+(p.location||'')).includes(q)));return l.length?l.map((p,i)=>postCard(p,i)).join(''):'<div class="empty" style="grid-column:1/-1">Aucun résultat.</div>';}
+function newsDraw(){const g=$('#newsGrid');g.innerHTML=newsList();trWalk(g);$$('#newsGrid .reveal').forEach(e=>e.classList.add('in'));}
+function newsPick(b,c){newsCat=E(c);$$('#newsF .fchip').forEach(x=>x.classList.toggle('on',x===b));newsDraw();}
+function viewNewsAll(){newsQ='';const cats=[...new Set(DB.posts.map(p=>p.cat))];if(!cats.includes(newsCat))newsCat='';
+ return `${subHero(T('nav_news'),T('news_sub'))}
+ <section class="sec" style="padding-top:44px"><div class="wrap">
+   <div class="tools"><label class="search">${ico('search',18)}<input type="search" placeholder="Rechercher une actualité" aria-label="Rechercher une actualité" oninput="newsQ=this.value;newsDraw()"></label>
+   <div class="filters" id="newsF" style="margin:0"><button class="fchip ${newsCat?'':'on'}" onclick="newsPick(this,'')">Toutes</button>${cats.map(c=>`<button class="fchip ${c===newsCat?'on':''}" onclick="newsPick(this,this.dataset.c)" data-c="${c}">${c}</button>`).join('')}</div></div>
+   <div class="grid3" id="newsGrid">${newsList()}</div>
+ </div></section>${footer()}`;
+}
+function subHero(t,sub){return `<section class="subhero"><div class="rings"></div><div class="wrap"><div class="crumb"><a href="#home">${T('nav_home')}</a> / ${t}</div><h1>${t}</h1><p>${sub}</p></div></section>`;}
+function viewPost(sl){const p=DB.posts.find(x=>slug(x.id)===sl);if(!p)return viewNewsAll();
+ const u=me(),a=p.authorId?byId(p.authorId):null,im=postImg(p),going=p.going||[],inn=u&&going.includes(u.id);
+ const others=DB.posts.filter(x=>x!==p).slice(0,3),d=(p.eventDate||'').replace(/-/g,'');
+ let nx='';if(d){const[y,m,dd]=p.eventDate.split('-').map(Number);nx=new Date(Date.UTC(y,m-1,dd+1)).toISOString().slice(0,10).replace(/-/g,'');}
+ const cal=d?`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(dec(p.title))}&dates=${d}/${nx}&location=${encodeURIComponent(dec(p.location))}&details=${encodeURIComponent(dec(p.body))}`:'';
+ return `<div style="height:var(--nav)"></div><article class="wrap postPage">
+  <a class="backl" href="#news-all">${ico('back',17)}<span>Retour aux actualités</span></a>
+  <div class="ptop"><div><span class="tag ${p.type==='event'?'ev':'an'}">${p.cat}</span><h1>${p.title}</h1>
+   <div class="pmeta">${p.eventDate?`<span>${ico('cal',18)}${fmtDate(p.eventDate)}</span>`:`<span>${fmtDate(p.date)}</span>`}${p.location?`<span>${ico('pin',18)}${p.location}</span>`:''}<span>${a?fullName(a):'JCI Jendouba'}</span></div>
+   <p class="pbody">${p.body.replace(/\n/g,'<br>')}</p>
+   <div class="pact">${p.type!=='event'||!p.eventDate?'':!isNext(p)?`<span class="pill">Événement terminé</span>`:!u?`<a class="btn btn-p" href="#login">Connectez-vous pour participer</a>`:u.status==='pending'?`<span class="pill">Compte en attente</span>`:`<button class="btn ${inn?'btn-ghost':'btn-p'}" onclick="joinEv('${p.id}')">${inn?'Annuler ma participation':'Je participe'}</button>`}
+    ${isNext(p)?`<a class="btn btn-ghost" target="_blank" rel="noopener" href="${cal}">${ico('calp',18)}<span>Ajouter à Google Agenda</span></a>`:''}
+    <button class="btn btn-ghost" onclick="copyLink()">${ico('copy',18)}<span>Copier le lien</span></button></div>
+   ${canEdit(u,p)?`<div class="panel" style="margin-top:28px"><div class="ph" style="margin-bottom:10px"><h3>${isNext(p)||going.length?`Participants (${going.length})`:tr('Administration')}</h3><div class="sp"></div><button class="btn btn-ghost btn-sm" onclick="editPost('${p.id}')">${ico('edit',16)}</button><button class="btn btn-ghost btn-sm" onclick="askDel(&quot;delPost('${p.id}')&quot;)">${ico('trash',16)}</button></div>${isNext(p)||going.length?(going.length?`<div class="chips">${going.map(byId).filter(Boolean).map(m=>`<span class="pill">${fullName(m)}</span>`).join('')}</div>`:'<p class="muted">Aucune inscription pour le moment.</p>'):''}</div>`:''}
+  </div>${im?`<img class="pimg" src="${im}" alt="${p.title}" onclick="openLb([{s:this.src,l:this.alt}],0)">`:''}</div>
+  ${others.length?`<h2 class="also">À lire aussi</h2><div class="grid3">${others.map((x,i)=>postCard(x,i)).join('')}</div>`:''}
+ </article>${footer()}`;}
+function joinEv(id){const u=me(),p=DB.posts.find(x=>x.id===id);if(!u||!p||!isNext(p)||u.status==='pending')return;p.going=p.going||[];const i=p.going.indexOf(u.id);i<0?p.going.push(u.id):p.going.splice(i,1);save();const y=scrollY;go(location.hash);window.scrollTo({top:y,behavior:'instant'});}
+function copyLink(){const t=location.href;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(tr('Copier le lien'),'ok')).catch(()=>modal(`<h3>Copier le lien</h3><input style="width:100%;margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:10px" readonly value="${E(t)}" onclick="this.select()">`));}
+function viewBureauAll(){
+ const tabs=DB.mandates.map(m=>m.year);
+ const sel=window._byear||CUR_YEAR;window._byear=sel;
+ const mandate=DB.mandates.find(m=>m.year===sel);
+ return `<div style="height:var(--nav)"></div>
+ <section class="sec"><div class="wrap">
+   <div class="sec-head" style="margin-bottom:24px"><span class="eyebrow">${T('nav_bureau')}</span><h2>${T('bureau_all')}</h2><p>${T('bureau_sub')}</p></div>
+   <div class="yearTabs">${tabs.length<2?'':tabs.map(y=>`<button class="yearTab ${y===sel?'on':''}" onclick="window._byear=${y};go('#bureau-all')">${y===CUR_YEAR?'★ ':''}${y}</button>`).join('')}</div>
+   <div class="bureauGrid" style="margin-bottom:60px">${bureauCards(mandate)}</div>
+   <div class="sec-head" style="margin-bottom:30px"><span class="eyebrow">1977–2027</span><h2>${T('tree')}</h2><p>${T('tree_sub')}</p></div>
+   ${presidentsTree()}
+ </div></section>${footer()}`;
+}
+function presidentsTree(){
+ const m=DB.mandates.find(x=>x.year===CUR_YEAR),cur=byId(m.presidentId);
+ const split=n=>{const w=n.split(' ');return{firstName:w[0],lastName:w[w.length-1],color:palette(n)};};
+ const rows=[{p:cur,name:fullName(cur),year:CUR_YEAR,now:1},
+  ...(DB.past||[]).slice().reverse().map(x=>({p:byId(x.id)||split(x.name),name:x.name,year:x.year})),
+  ...DB.history.filter(h=>h.type==='president').flatMap(h=>(h.people||[]).map(q=>({p:split(q.name),name:q.name,url:q.linkedin,year:h.year}))).sort((a,b)=>(parseInt(b.year)||0)-(parseInt(a.year)||0))];
+ return `<div class="tree">${rows.map((x,i)=>{const w=/Moncef Barouni/.test(x.name);return `${i?'<div class="tconn"></div>':''}<div class="tnode ${w?'root':''}"><div class="av">${w?`<img src="${MEDIA.barouni}" alt="" width="50" height="50" style="display:block">`:avatar(x.p,50)}</div>
+  <div><h5>${x.url?`<a href="${x.url}" target="_blank" rel="noopener">${x.name}</a>`:x.name}</h5><small>${x.year} · ${x.now?T('cur'):T('ex')}${w?'<br>'+T('world'):''}</small></div></div>`;}).join('')}</div>`;
+}
+function viewHistory(){
+ const sel=window._hcat||'all';window._hcat=sel;
+ const list=DB.history.filter(h=>sel==='all'||h.cat===sel);
+ return `
+ <section class="subhero"><div class="rings"></div><div class="wrap">
+   <div class="crumb"><a href="#home">${T('nav_home')}</a> / ${T('hist_title')}</div>
+   <h1>${T('hist_title')}</h1>
+   <p>${T('hist_sub')}</p>
+ </div></section>
+ <section class="sec"><div class="wrap">
+   <div class="filters">${Object.entries(HCATS).map(([k,v])=>`<button class="fchip ${k===sel?'on':''}" onclick="window._hcat='${k}';go('#history')">${T(k==='50ans'?'a50':k)}</button>`).join('')}</div>
+   <div class="tl">${list.length?list.map(tlRow).join(''):'<div class="empty">Aucune entrée dans cette catégorie</div>'}</div>
+   <div style="text-align:center;margin-top:44px"><a class="btn btn-ghost" href="#bureau-all">${T('bureau_all')} →</a></div>
+ </div></section>${footer()}`;
+}
+function tlRow(h){
+ const names=(h.people||[]).map(p=>p.linkedin?`<a href="${p.linkedin}" target="_blank" rel="noopener">${p.name}</a>`:`<span>${p.name}</span>`).join(', ');
+ return `<div class="tlrow ${h.highlight?'hl':''} reveal"><div class="tldot"></div>
+   <div class="tlyear">${h.year}</div>
+   <div class="tlcard">
+     <div class="tt"><span class="tlbadge ${h.type==='milestone'?'m':''}">${h.type==='president'?'Présidence':'Événement'}</span><h3>${h.title}</h3></div>
+     ${names?`<div class="names">${names}</div>`:''}
+     <p>${h.body}</p>
+   </div></div>`;
+}
+
+/* ================= AUTH ================= */
+function viewLogin(signup){
+ return `<div class="authWrap">
+   <div class="authSide"><div class="mesh"></div><div class="in">
+     <a href="#home" class="brand" style="margin-bottom:30px">${brandLogo(true,40)}</a>
+     <h2 style="font-size:36px;color:#fff;margin-bottom:14px">${signup?'Rejoignez le mouvement.':'Content de vous revoir.'}</h2>
+     <p style="color:rgba(255,255,255,.8);font-size:16px;max-width:380px">${signup?'Créez votre compte membre, complétez votre profil et accédez à l’espace privé de la JCI Jendouba.':'Connectez-vous à votre espace membre pour suivre les actualités, vos notifications et le bureau.'}</p>
+     <div class="trust" style="margin-top:36px"><div class="t"><b>${DB.members.length}</b><span>membres actifs</span></div><div class="t"><b>${DB.posts.length}</b><span>publications</span></div></div>
+   </div></div>
+   <div class="authForm">
+     <h2 style="font-size:28px;margin-bottom:6px">${signup?'Créer un compte':'Se connecter'}</h2>
+     <p class="muted" style="margin-bottom:22px">${signup?'Votre adhésion sera validée par le bureau.':'Accédez à votre espace membre.'}</p>
+     <form onsubmit="return ${signup?'doSignup(event)':'doLogin(event)'}">
+       ${signup?`<div class="row2"><div class="field"><label>Prénom</label><input name="fn" required placeholder="Nour"></div><div class="field"><label>Nom</label><input name="ln" required placeholder="Jebali"></div></div>`:''}
+       <div class="field"><label>Email</label><input type="email" name="email" required placeholder="vous@email.com"></div>
+       ${signup?`<div class="field"><label>Téléphone</label><input name="phone" placeholder="+216 ..."></div>`:''}
+       <div class="field"><label>Mot de passe</label><input type="password" name="pw" required placeholder="••••••••"></div>
+       <p class="muted" style="font-size:12.5px;margin:-6px 0 14px">Version de démonstration : le mot de passe n’est pas vérifié. N’utilisez pas un vrai mot de passe.</p>
+       <button class="btn btn-p btn-block" type="submit">${signup?'Créer mon compte':'Se connecter'} →</button>
+     </form>
+     <div class="demoNote">
+       <b>Mode démo</b> — essayez chaque rôle en un clic :
+       <div class="demoBtns">
+         <button onclick="demoLogin('u_vppr')">Owner (vous)</button>
+         <button onclick="demoLogin('u_pres')">Président</button>
+         <button onclick="demoLogin('u_vpfd')">Bureau</button>
+         <button onclick="demoLogin('u_m1')">Membre</button>
+       </div>
+     </div>
+     <p class="muted" style="margin-top:22px;text-align:center;font-size:14px">${signup?'Déjà membre ?':'Pas encore de compte ?'}
+       <a href="${signup?'#login':'#join'}" style="color:var(--blue);font-weight:700">${signup?'Se connecter':'Créer un compte'}</a></p>
+   </div>
+ </div>`;
+}
+function doLogin(e){e.preventDefault();const f=e.target;const email=f.email.value.trim().toLowerCase();
+ const u=allPeople().find(p=>p.email.toLowerCase()===email);
+ if(!u){toast('Aucun compte avec cet email. Essayez le mode démo.','err');return false;}
+ session.userId=u.id;save();toast('Connexion réussie · Bienvenue '+u.firstName,'ok');go('#app-dash');return false;}
+function doSignup(e){e.preventDefault();const f=e.target;
+ const email=f.email.value.trim().toLowerCase();
+ if(allPeople().some(p=>p.email.toLowerCase()===email)){toast('Cet email est déjà utilisé.','err');return false;}
+ const id='u_'+Date.now();
+ const nu={id,firstName:E(f.fn.value),lastName:E(f.ln.value),role:'member',email:E(email),phone:E(f.phone.value),
+   bio:'',photo:null,color:palette(id),joinedYear:CUR_YEAR,status:'pending',linkedin:'',facebook:''};
+ DB.pending.push(nu);session.userId=id;save();
+ toast('Compte créé ! En attente de validation du bureau.','ok');go('#app-dash');return false;}
+function demoLogin(id){session.userId=id;save();toast('Mode démo : '+fullName(byId(id)),'ok');go('#app-dash');}
+function logout(){session.userId=null;save();toast('À bientôt !');go('#home');}
+
+/* ================= APP (authenticated) ================= */
+let appTab='home';
+function viewApp(){
+ const u=me();if(!u){go('#login');return'';}
+ const admin=isAdmin(u);
+ if((ADMIN_TABS.includes(appTab)&&!admin)||(appTab==='owner'&&!isOwner(u))||(appTab==='publish'&&!canPost(u)))appTab='home';
+ const tabs=[['home','🏠','Accueil'],['notifs','🔔','Notifications'],['profile','👤','Mon profil']];
+ if(canPost(u))tabs.splice(1,0,['publish','✍️','Publier']);
+ if(admin){tabs.push(['members','👥','Membres'],['broadcast','📣','Notifier'],['handover','🎖','Bureau & Passation'],['histoire','🕰️','Histoire'],['galerie','🖼️','Galerie']);}
+ if(isOwner(u))tabs.push(['owner','👑','Administration']);
+ const unread=DB.notifs.filter(n=>targetedAt(n,u)&&!n.readBy.includes(u.id)).length;
+ return `<div class="shell">
+   <aside class="side">
+     <a href="#home" class="brand" style="margin:4px 8px 20px">${brandLogo(true,34)}</a>
+     ${tabs.map(([t,em,lb])=>`<button class="snav ${t===appTab?'on':''}" onclick="appGo('${t}')">${ico(t)}<span>${lb}</span>${t==='notifs'&&unread?` <span style="margin-inline-start:auto;background:var(--bad);color:#fff;font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px">${unread}</span>`:''}</button>`).join('')}
+     <div class="spacer"></div>
+     <button class="snav" onclick="location.hash='#home'">${ico('site')}Voir le site public</button>
+     <button class="snav" onclick="logout()">${ico('out')}${T('logout')}</button>
+   </aside>
+   <main class="main">
+     <div class="mtabs">${tabs.map(([t,,lb])=>`<button class="${t===appTab?'on':''}" onclick="appGo('${t}')">${ico(t,17)}${lb}${t==='notifs'&&unread?` (${unread})`:''}</button>`).join('')}<button onclick="location.hash='#home'">${ico('site',17)}Site</button><button onclick="logout()">${ico('out',17)}${T('logout')}</button></div>
+     <div class="topbar">
+       <div><h1>${tabTitle()}</h1><p class="muted" style="font-size:14px">${tabSub(u)}</p></div>
+       <div class="sp"></div>
+       <button class="bell" aria-label="Notifications" onclick="appGo('notifs')">${ico('notifs')}${unread?`<span class="dot">${unread}</span>`:''}</button>
+       <div class="who"><div class="av">${avatar(u,42)}</div><div><b>${fullName(u)}</b><small>${isOwner(u)?'👑 Fondateur · ':''}${roleTitle(u.role)}</small></div></div>
+     </div>
+     ${appBody(u)}
+   </main>
+ </div>`;
+}
+const targetedAt=(n,u)=>n.target==='all'||n.target===u.id||(n.target==='bureau'&&BUREAU_ROLES.includes(u.role))||(n.target==='bureau'&&u.role==='owner');
+function tabTitle(){return {home:'Tableau de bord',publish:editId?'Modifier la publication':'Publier une actualité',notifs:'Notifications',profile:'Mon profil',members:'Gestion des membres',broadcast:'Envoyer une notification',handover:'Bureau & Passation',histoire:'Histoire & présidents',galerie:'Galerie — Nos actions',owner:'Administration'}[appTab];}
+function tabSub(u){return {home:`Bonjour ${u.firstName}, voici l’activité de la JCI Jendouba.`,publish:'Créez un événement ou une annonce visible sur le site.',notifs:'Vos messages et alertes du bureau.',profile:'Vos informations et votre photo publique.',members:'Validez, promouvez ou retirez des membres.',broadcast:'Adressez un message aux membres de votre choix.',handover:'Composez le bureau et transmettez la présidence.',histoire:'Alimentez la page « Notre histoire » : président·e·s, années et jalons.',galerie:'Gérez les photos de « Nos actions » et le diaporama de la page d\'accueil.',owner:'Accès propriétaire — contrôle total de la plateforme.'}[appTab];}
+function appGo(t){editId=null;appTab=t;renderApp();}
+const ADMIN_TABS=['members','broadcast','handover','histoire','galerie'];
+function appBody(u){
+ switch(appTab){
+  case'home':return appHome(u);
+  case'publish':return appPublish(u);
+  case'notifs':return appNotifs(u);
+  case'profile':return appProfile(u);
+  case'members':return appMembers(u);
+  case'broadcast':return appBroadcast(u);
+  case'handover':return appHandover(u);
+  case'histoire':return appHistory(u);
+  case'galerie':return appGalerie(u);
+  case'owner':return appOwner(u);
+ }return'';
+}
+function renderApp(){$('#app').innerHTML=viewApp();trWalk($('#app'));initReveal();if(appTab==='publish')livePrev();const on=$('.mtabs .on');if(on)on.parentNode.scrollLeft=on.offsetLeft-60;window.scrollTo(0,0);}
+
+const hasContact=p=>!!(p.linkedin||p.facebook||(p.email&&p.showEmail)||(p.phone&&p.showPhone));
+function todoPanel(u){const it=[[u.photo,'photo'],[u.phone,'téléphone'],[u.bio,'bio'],[hasContact(u),'contact']],ok=it.filter(x=>x[0]).length,pc=ok*25;
+ const mis=isAdmin(u)?DB.mandates.find(m=>m.year===CUR_YEAR).board.map(b=>byId(b.id)).filter(p=>p&&(!p.photo||!hasContact(p))):[];
+ if(pc===100&&!mis.length)return'';
+ return `<div class="panel"><h3 style="margin-bottom:14px">À compléter</h3><div class="todo">
+  ${pc<100?`<div><b>Votre profil</b> <span class="muted">${pc} %</span><div class="bar"><i style="width:${pc}%"></i></div><p class="muted">${it.map(x=>`<span class="${x[0]?'done':''}"><span>${x[1]}</span></span>`).join(' ')}</p><button class="btn btn-ghost btn-sm" onclick="appGo('profile')">Compléter mon profil</button></div>`:''}
+  ${mis.length?`<div><b>Cartes du bureau sans photo ou sans contact</b><div class="chips" style="margin-top:12px">${mis.map(p=>`<span class="pill">${fullName(p)}</span>`).join('')}</div></div>`:''}</div></div>`;}
+function appHome(u){
+ const admin=isAdmin(u);
+ const pend=DB.pending.length;
+ const stats=[['members',DB.members.length,'Membres actifs','linear-gradient(135deg,#0077B6,#0097D7)'],
+   ['cal',DB.posts.filter(p=>p.type==='event').length,'Événements','linear-gradient(135deg,#231D52,#3B3A8F)'],
+   ['broadcast',DB.posts.filter(p=>p.type==='announcement').length,'Annonces','linear-gradient(135deg,#F6B733,#F79009)'],
+   ['notifs',DB.notifs.length,'Notifications','linear-gradient(135deg,#2A8C8C,#57BCBC)']];
+ const myNotifs=DB.notifs.filter(n=>targetedAt(n,u)).slice(0,3);
+ return `
+  <div class="statRow">${stats.map(s=>`<div class="stat"><div class="ic" style="background:${s[3]};color:#fff">${ico(s[0],22)}</div><b>${s[1]}</b><br><span>${s[2]}</span></div>`).join('')}</div>
+  ${admin&&pend?`<div class="panel" style="border:1.5px solid rgba(247,144,9,.4);background:rgba(247,144,9,.05)">
+     <div class="ph"><div><h3>${pend} adhésion(s) en attente</h3><p class="muted" style="font-size:13.5px">De nouveaux membres attendent votre validation.</p></div><div class="sp"></div><button class="btn btn-p btn-sm" onclick="appGo('members')">Gérer →</button></div></div>`:''}
+  ${todoPanel(u)}
+  <div class="grid2" style="align-items:start">
+    <div class="panel"><div class="ph"><h3>Dernières publications</h3><div class="sp"></div>${canPost(u)?`<button class="btn btn-ghost btn-sm" onclick="appGo('publish')">+ Publier</button>`:''}</div>
+      ${DB.posts.slice(0,4).map(p=>`<div class="notifItem"><div class="ic" style="overflow:hidden">${postThumb(p)}</div><div style="flex:1"><div style="display:flex;gap:8px;align-items:center"><span class="tag ${p.type==='event'?'ev':'an'}">${p.cat}</span><small class="muted">${fmtDate(p.date)}</small></div><a href="#post-${slug(p.id)}"><b style="font-size:14.5px">${p.title}</b></a></div>${canEdit(u,p)?`<button class="btn btn-ghost btn-sm" onclick="editPost('${p.id}')" title="Modifier la publication">${ico('edit',17)}</button><button class="btn btn-ghost btn-sm" onclick="askDel(&quot;delPost('${p.id}')&quot;)" title="Supprimer">${ico('trash',17)}</button>`:''}</div>`).join('')}
+    </div>
+    <div class="panel"><div class="ph"><h3>Vos notifications</h3><div class="sp"></div><button class="btn btn-ghost btn-sm" onclick="appGo('notifs')">Tout voir</button></div>
+      ${myNotifs.length?myNotifs.map(n=>notifRow(n,u)).join(''):emptyBox('Aucune notification')}
+    </div>
+  </div>
+  <div class="panel"><div class="ph"><h3>Bureau exécutif ${CUR_YEAR}</h3><div class="sp"></div><a class="btn btn-ghost btn-sm" href="#bureau-all">Historique</a></div>
+    <div class="bureauGrid">${bureauCards(DB.mandates.find(m=>m.year===CUR_YEAR))}</div>
+  </div>`;
+}
+function emptyBox(t){return `<div class="empty">${t}</div>`;}
+function notifRow(n,u){const unread=!n.readBy.includes(u.id);const from=byId(n.fromId);
+ return `<div class="notifItem ${unread?'unread':''}" onclick="readNotif('${n.id}')"><div class="ic">${ico('notifs')}</div><div style="flex:1"><b style="font-size:14.5px">${n.title}</b><p class="muted" style="font-size:13px">${n.body}</p><small class="muted">${fullName(from)} · ${fmtDate(n.date)} · ${n.target==='all'?'Tous':n.target==='bureau'?'Bureau':'Vous'}</small></div>${unread?'<span style="width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none;margin-top:6px"></span>':''}</div>`;}
+function readNotif(id){const u=me();const n=DB.notifs.find(x=>x.id===id);if(n&&!n.readBy.includes(u.id)){n.readBy.push(u.id);save();renderApp();}}
+
+function appPublish(u){
+ return `<div class="panel" style="max-width:720px">
+   <form id="pubForm" onsubmit="return createPost(event)" oninput="livePrev()">
+     <div class="field"><label>Type de publication</label>
+       <div class="seg" id="ptype"><button type="button" class="on" onclick="pType(this,'event')">Événement</button><button type="button" onclick="pType(this,'announcement')">Annonce</button></div>
+       <input type="hidden" name="type" value="event">
+     </div>
+     <div class="field"><label>Titre</label><input name="title" required placeholder="Ex : Formation Leadership"></div>
+     <div class="field"><label>Catégorie</label><input name="cat" required placeholder="Ex : Formation, Action, Annonce" value="Événement"></div>
+     <div class="field"><label>Description</label><textarea name="body" rows="4" required placeholder="Décrivez la publication..."></textarea></div>
+     <div class="field"><label>Photo (optionnel)</label><input type="file" name="photo" accept="image/*"></div>
+     <div class="row2" id="evFields">
+       <div class="field"><label>Date de l'événement</label><input type="date" name="eventDate"></div>
+       <div class="field"><label>Lieu</label><input name="location" placeholder="Jendouba"></div>
+     </div>
+     ${isAdmin(u)&&!editId?'<label class="ck" style="margin-bottom:18px"><input type="checkbox" name="notify"> <span>Notifier tous les membres</span></label><br>':''}
+     <button class="btn btn-p" type="submit">${editId?'Enregistrer les modifications':'Publier'}</button>${editId?' <button class="btn btn-ghost" type="button" onclick="editId=null;appGo(\'home\')">Annuler</button>':''}
+   </form>
+ </div>
+ <div class="panel" style="max-width:720px"><h3 style="margin-bottom:14px">Aperçu en direct</h3><div class="grid3" style="grid-template-columns:1fr"><div id="prev"></div></div></div>`;
+}
+window.pType=(btn,v)=>{$$('#ptype button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');$('[name=type]').value=v;$('#evFields').style.display=v==='event'?'grid':'none';$('[name=cat]').value=v==='event'?'Événement':'Annonce';livePrev();};
+let editId=null;
+function editPost(id){const p=DB.posts.find(x=>x.id===id);if(!canEdit(me(),p))return;editId=id;appTab='publish';go('#app-dash');
+ const f=$('#pubForm');pType($$('#ptype button')[p.type==='event'?0:1],p.type);for(const k of['title','cat','body','location','eventDate'])f[k].value=dec(p[k]);livePrev();}
+function createPost(e){e.preventDefault();const f=e.target,u=me(),ev=f.type.value==='event',old=editId?DB.posts.find(x=>x.id===editId):null;
+ if(old?!canEdit(u,old):!canPost(u))return false;
+ const done=img=>{const v={type:f.type.value,title:E(f.title.value),cat:E(f.cat.value),body:E(f.body.value),location:ev?E(f.location.value):'',eventDate:ev?f.eventDate.value:''};if(img)v.img=img;
+  const bak=JSON.stringify([DB.posts,DB.notifs]);let p=old;
+  if(old)Object.assign(old,v);else{p={id:'p_'+Date.now(),authorId:u.id,date:today(),...v};DB.posts.unshift(p);
+   if(f.notify&&f.notify.checked)DB.notifs.unshift({id:'n_'+Date.now(),title:p.title,body:p.body.slice(0,160).replace(/&[^;]*$/,''),fromId:u.id,target:'all',date:today(),readBy:[]});}
+  if(!save()){[DB.posts,DB.notifs]=JSON.parse(bak);toast(FULL,'err');return;}editId=null;appTab='home';toast('Publication en ligne !','ok');location.hash='#post-'+slug(p.id);};
+ const file=f.photo.files[0];file?shrink(file,1000,done):done('');return false;}
+function livePrev(){const f=document.querySelector('#pubForm');if(!f)return;const op=editId&&DB.posts.find(x=>x.id===editId);$('#prev').innerHTML=postCard({img:op?postImg(op):'',type:f.type.value,title:E(f.title.value)||'Titre de la publication',cat:E(f.cat.value),body:E(f.body.value)||'La description apparaît ici.',location:f.type.value==='event'?E(f.location.value):'',eventDate:f.type.value==='event'?f.eventDate.value:'',authorId:me().id,date:today()},0).replace(' reveal','');trWalk($('#prev'));}
+function delPost(id){const p=DB.posts.find(x=>x.id===id);if(!p||!canEdit(me(),p))return;DB.posts=DB.posts.filter(x=>x!==p);save();toast('Publication supprimée');location.hash==='#app-dash'?renderApp():go('#news-all');}
+
+function appNotifs(u){
+ const list=DB.notifs.filter(n=>targetedAt(n,u)).sort((a,b)=>b.date.localeCompare(a.date));
+ return `<div class="panel">${list.length?list.map(n=>notifRow(n,u)).join(''):emptyBox('Aucune notification pour le moment')}</div>`;
+}
+function appProfile(u){
+ return `<div class="grid2" style="align-items:start">
+   <div class="panel" style="text-align:center">
+     <div style="width:120px;height:120px;border-radius:26px;overflow:hidden;margin:6px auto 14px;box-shadow:var(--sh)">${avatar(u,120)}</div>
+     <h3>${fullName(u)}</h3><div style="margin:6px 0"><span class="badge ${badgeClass(u.role)}">${roleTitle(u.role)}</span></div>
+     <p class="muted" style="font-size:14px">${u.email}</p>
+     <label class="btn btn-ghost btn-sm" style="margin-top:14px;cursor:pointer">Changer ma photo<input type="file" accept="image/*" style="display:none" onchange="uploadPhoto(event)"></label>
+     ${u.status==='pending'?`<div class="demoNote" style="margin-top:16px"><b>Compte en attente</b> de validation par le bureau.</div>`:''}
+   </div>
+   <div class="panel">
+     <h3 style="margin-bottom:16px">Mes informations</h3>
+     <form onsubmit="return saveProfile(event)">
+       <div class="row2"><div class="field"><label>Prénom</label><input name="fn" value="${u.firstName}" required></div><div class="field"><label>Nom</label><input name="ln" value="${u.lastName}" required></div></div>
+       <div class="field"><label>Email</label><input name="email" value="${u.email}" type="email" required></div>
+       <div class="field"><label>Téléphone</label><input name="phone" value="${u.phone||''}"></div>
+       <div class="row2"><div class="field"><label>LinkedIn</label><input name="linkedin" type="url" value="${u.linkedin||''}" placeholder="https://www.linkedin.com/in/..."></div><div class="field"><label>Facebook</label><input name="facebook" type="url" value="${u.facebook||''}" placeholder="https://www.facebook.com/..."></div></div>
+       <div class="field"><label>Afficher sur ma carte du bureau</label><label class="ck"><input type="checkbox" name="showEmail" ${u.showEmail?'checked':''}> Mon email</label> <label class="ck"><input type="checkbox" name="showPhone" ${u.showPhone?'checked':''}> Mon téléphone</label></div>
+       <div class="field"><label>Bio (visible sur le site si vous êtes au bureau)</label><textarea name="bio" rows="3">${u.bio||''}</textarea></div>
+       <button class="btn btn-p" type="submit">Enregistrer</button>
+     </form>
+   </div>
+ </div>`;
+}
+const badgeClass=r=>r==='owner'?'owner':r==='president'?'president':BUREAU_ROLES.includes(r)?'bureau':'member';
+function uploadPhoto(e){const file=e.target.files[0];if(!file)return;shrink(file,500,src=>{const p=allPeople().find(p=>p.id===session.userId),old=p.photo;p.photo=src;if(!save()){p.photo=old;toast(FULL,'err');return;}toast('Photo mise à jour','ok');renderApp();});}
+function saveProfile(e){e.preventDefault();const f=e.target;const u=allPeople().find(p=>p.id===session.userId);
+ u.firstName=E(f.fn.value);u.lastName=E(f.ln.value);u.email=E(f.email.value);u.phone=E(f.phone.value);u.bio=E(f.bio.value);u.linkedin=safeUrl(f.linkedin.value);u.facebook=safeUrl(f.facebook.value);u.showEmail=f.showEmail.checked;u.showPhone=f.showPhone.checked;
+ save();toast('Profil enregistré','ok');renderApp();return false;}
+
+function appMembers(u){
+ const pend=DB.pending;const act=DB.members;
+ return `${pend.length?`<div class="panel"><div class="ph"><h3>Adhésions en attente (${pend.length})</h3></div>
+   <table><tbody>${pend.map(p=>`<tr><td><div class="urow"><div class="av">${avatar(p,38)}</div><div><b>${fullName(p)}</b><br><small class="muted">${p.email}</small></div></div></td>
+     <td><span class="badge pending">En attente</span></td>
+     <td style="text-align:end;white-space:nowrap"><button class="btn btn-p btn-sm" onclick="approve('${p.id}')">✓ Valider</button> <button class="btn btn-ghost btn-sm" onclick="reject('${p.id}')">Refuser</button></td></tr>`).join('')}</tbody></table></div>`:''}
+  <div class="panel"><div class="ph"><h3>Membres actifs (${act.length})</h3><div class="sp"></div><label class="search sm">${ico('search',16)}<input type="search" placeholder="Rechercher un membre" aria-label="Rechercher un membre" oninput="const q=norm(this.value);$$('.mrow').forEach(r=>r.style.display=norm(r.textContent).includes(q)?'':'none')"></label></div>
+   <table><thead><tr><th>Membre</th><th>Rôle</th><th>Depuis</th><th></th></tr></thead><tbody>
+     ${act.map(p=>`<tr class="mrow"><td><div class="urow"><div class="av">${avatar(p,38)}</div><div><b>${fullName(p)}</b><br><small class="muted">${p.email}</small></div></div></td>
+       <td>${isOwner(p)?'👑 ':''}<span class="badge ${badgeClass(p.role)}">${roleTitle(p.role)}</span></td>
+       <td>${p.joinedYear||'—'}</td>
+       <td style="text-align:end;white-space:nowrap">
+         ${p.role==='president'?'<span class="muted" style="font-size:13px">Via la passation</span>':!isOwner(p)?`<select onchange="changeRole('${p.id}',this.value)" style="padding:6px 10px;border-radius:9px;border:1.5px solid var(--line);font-family:inherit;font-size:13px">
+           ${['vice_president','secretary_general','treasurer','bureau_member','member'].map(r=>`<option value="${r}" ${p.role===r?'selected':''}>${roleTitle(r)}</option>`).join('')}</select>
+           ${isOwner(u)&&p.id!==session.userId?` <button class="btn btn-ghost btn-sm" onclick="removeMember('${p.id}')">${ico('trash',17)}</button>`:''}`
+         :`<span class="muted" style="font-size:13px">Propriétaire</span>`}</td></tr>`).join('')}
+   </tbody></table></div>`;
+}
+function approve(id){const i=DB.pending.findIndex(p=>p.id===id);if(i<0)return;const p=DB.pending.splice(i,1)[0];p.status='active';DB.members.push(p);
+ DB.notifs.unshift({id:'n_'+Date.now(),title:'Adhésion validée',body:'Bienvenue officiellement à la JCI Jendouba !',fromId:session.userId,target:p.id,date:today(),readBy:[]});
+ save();toast(fullName(p)+' validé·e','ok');renderApp();}
+function reject(id){DB.pending=DB.pending.filter(p=>p.id!==id);save();toast('Candidature refusée');renderApp();}
+function changeRole(id,role){const p=DB.members.find(x=>x.id===id);if(!p)return;
+ if(role==='president'){toast('Pour transmettre la présidence, utilisez « Bureau & Passation ».','err');renderApp();return;}
+ p.role=role;const mb=DB.mandates.find(m=>m.year===CUR_YEAR);mb.board=mb.board.filter(b=>b.id!==id);if(BUREAU_ROLES.includes(role))mb.board.push({id,role});
+ save();toast(fullName(p)+' · '+roleTitle(role),'ok');renderApp();}
+function removeMember(id){const p=DB.members.find(x=>x.id===id);if(!confirmMini('Retirer '+fullName(p)+' ?'))return;}
+function confirmMini(msg){return true;} // replaced by modal below
+window.removeMember=function(id){const p=DB.members.find(x=>x.id===id);modal(`<h3>Retirer ce membre ?</h3><p class="muted" style="margin:10px 0 20px">${fullName(p)} sera retiré·e de la liste des membres. (Démo)</p><div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn btn-ghost btn-sm" onclick="closeModal()">Annuler</button><button class="btn btn-p btn-sm" style="background:var(--bad)" onclick="DB.members=DB.members.filter(m=>m.id!=='${id}');save();closeModal();toast('Membre retiré');renderApp()">Retirer</button></div>`);};
+function today(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-');}
+
+function appBroadcast(u){
+ const targets=DB.members;
+ return `<div class="panel" style="max-width:760px"><form onsubmit="return sendNotif(event)">
+   <div class="field"><label>Destinataires</label>
+     <div class="seg" id="tseg"><button type="button" class="on" onclick="setTarget(this,'all')">Tous</button><button type="button" onclick="setTarget(this,'bureau')">Bureau</button><button type="button" onclick="setTarget(this,'custom')">Sélection</button></div>
+     <input type="hidden" name="target" value="all">
+   </div>
+   <div id="customT" style="display:none" class="field"><label>Choisir des membres</label>
+     <div class="chips">${targets.map(m=>`<label class="chk"><input type="checkbox" value="${m.id}" onchange="this.closest('.chk').classList.toggle('on',this.checked)">${fullName(m)}</label>`).join('')}</div></div>
+   <div class="field"><label>Titre</label><input name="title" required placeholder="Ex : Réunion du bureau"></div>
+   <div class="field"><label>Message</label><textarea name="body" rows="4" required placeholder="Votre message..."></textarea></div>
+   <button class="btn btn-p" type="submit">Envoyer la notification</button>
+ </form></div>
+ <div class="panel" style="max-width:760px"><h3 style="margin-bottom:12px">Notifications envoyées</h3>
+   ${DB.notifs.filter(n=>n.fromId===session.userId||isOwner(u)).slice(0,6).map(n=>`<div class="notifItem"><div class="ic">${ico('broadcast')}</div><div style="flex:1"><b style="font-size:14px">${n.title}</b><p class="muted" style="font-size:13px">${n.body}</p><small class="muted">${n.target==='all'?'Tous les membres':n.target==='bureau'?'Bureau':'Sélection'} · ${fmtDate(n.date)} · ${n.readBy.length} lu(s)</small></div></div>`).join('')||emptyBox('Rien envoyé pour le moment')}</div>`;
+}
+window.setTarget=(btn,v)=>{$$('#tseg button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');$('[name=target]').value=v;$('#customT').style.display=v==='custom'?'block':'none';};
+function sendNotif(e){e.preventDefault();const f=e.target;const target=f.target.value;const u=me();
+ let recips=[];
+ if(target==='custom'){recips=$$('#customT input:checked').map(c=>c.value);if(!recips.length){toast('Sélectionnez au moins un membre','err');return false;}}
+ const mk=t=>({id:'n_'+Date.now()+Math.random().toString(36).slice(2,5),title:E(f.title.value),body:E(f.body.value),fromId:u.id,target:t,date:today(),readBy:[]});
+ if(target==='custom'){recips.forEach(r=>DB.notifs.unshift(mk(r)));}else{DB.notifs.unshift(mk(target));}
+ save();toast('Notification envoyée ✓','ok');appGo('home');return false;}
+
+function appHandover(u){
+ const mandate=DB.mandates.find(m=>m.year===CUR_YEAR);
+ const rows=[...mandate.board].sort((a,b)=>(BOARD_RANK[a.role]??9)-(BOARD_RANK[b.role]??9)).map(slot=>{const p=byId(slot.id);
+   return `<tr><td><b>${slot.title||roleTitle(slot.role)}</b></td><td>${p?`<div class="urow"><div class="av">${avatar(p,34)}</div>${fullName(p)}${isOwner(p)?' 👑':''}</div>`:'<span class="muted">Vacant</span>'}</td></tr>`;}).join('');
+ const candidates=DB.members.filter(m=>m.id!==mandate.presidentId);
+ return `<div class="grid2" style="align-items:start">
+   <div class="panel"><h3 style="margin-bottom:14px">Bureau exécutif ${CUR_YEAR}</h3>
+     <table><tbody>${rows}</tbody></table>
+   </div>
+   <div class="panel" style="border:1.5px solid rgba(246,183,51,.4);background:rgba(246,183,51,.04)">
+     <h3 style="margin-bottom:6px">Passation de la présidence</h3>
+     <p class="muted" style="font-size:13.5px;margin-bottom:16px">Transmettez vos privilèges de président·e à un·e membre. L’ancien·ne président·e rejoint l’arbre des présidents, et le·la successeur·e obtient tous les droits d’administration.</p>
+     ${isAdmin(u)?`<div class="field"><label>Nouveau·elle président·e</label>
+       <select id="succ" style="width:100%;padding:12px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:15px">
+         <option value="">— Choisir un membre —</option>${candidates.map(c=>`<option value="${c.id}">${fullName(c)} · ${roleTitle(c.role)}</option>`).join('')}</select></div>
+       <button class="btn btn-g" onclick="doHandover()">Transmettre la présidence →</button>`
+       :'<p class="muted">Réservé au·à la président·e.</p>'}
+   </div>
+ </div>
+ <div class="panel"><div class="ph"><h3>Arbre des présidents</h3></div>${presidentsTree()}</div>`;
+}
+function doHandover(){const u=me();const succId=$('#succ').value;if(!succId){toast('Choisissez un·e successeur·e','err');return;}
+ const succ=byId(succId);
+ modal(`<h3>Confirmer la passation</h3><p class="muted" style="margin:10px 0 18px">La présidence sera transmise à <b>${fullName(succ)}</b>.<br>Vous deviendrez membre et serez enregistré·e comme ancien·ne président·e du mandat ${CUR_YEAR}.</p>
+  <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn btn-ghost btn-sm" onclick="closeModal()">Annuler</button><button class="btn btn-g btn-sm" onclick="confirmHandover('${succId}')">Confirmer la passation</button></div>`);}
+function confirmHandover(succId){const mandate=DB.mandates.find(m=>m.year===CUR_YEAR);const oldPresId=mandate.presidentId;
+ const oldPres=DB.members.find(m=>m.id===oldPresId);const succ=DB.members.find(m=>m.id===succId);
+ // outgoing president becomes a member again (unless they're the owner, who keeps full rights)
+ if(oldPres&&oldPres.role==='president'&&!oldPres.owner)oldPres.role='member';
+ if(succ)succ.role='president';
+ if(oldPres&&oldPresId!==succId)(DB.past=DB.past||[]).push({id:oldPresId,name:fullName(oldPres),year:mandate.year,on:today()});
+ mandate.presidentId=succId;
+ // rebuild the board: drop the successor's old slot + the old president slot, put successor as president,
+ // and record the outgoing president as a board member of the same mandate
+ let board=mandate.board.filter(b=>b.id!==succId&&b.role!=='president');
+ board.unshift({id:succId,role:'president'});
+ if(oldPresId&&oldPresId!==succId)board.push({id:oldPresId,role:'bureau_member',title:'Ancien·ne président·e'});
+ mandate.board=board;
+ DB.notifs.unshift({id:'n_'+Date.now(),title:'Nouvelle présidence',body:`${fullName(succ)} est désormais président·e de la JCI Jendouba.`,fromId:succId,target:'all',date:today(),readBy:[]});
+ save();closeModal();toast('Passation effectuée · '+fullName(succ)+' est président·e','ok');appGo(isAdmin(me())?'handover':'home');}
+
+function appHistory(u){
+ return `<div class="grid2" style="align-items:start">
+  <div class="panel"><h3 style="margin-bottom:6px">${hEdit?"Modifier l'entrée":"Ajouter à l'histoire"}</h3>
+   <p class="muted" style="font-size:13.5px;margin-bottom:16px">Chaque entrée apparaît sur la page publique « Notre histoire ».</p>
+   <form onsubmit="return addHistory(event)">
+     <div class="row2"><div class="field"><label>Année</label><input name="year" required placeholder="1986 ou 1982–83"></div>
+       <div class="field"><label>Catégorie</label><select name="cat">${Object.entries(HCATS).filter(([k])=>k!=='all').map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div></div>
+     <div class="field"><label>Type</label><div class="seg" id="htype"><button type="button" class="on" onclick="hType(this,'president')">Présidence</button><button type="button" onclick="hType(this,'milestone')">Événement</button></div><input type="hidden" name="type" value="president"></div>
+     <div class="field"><label>Titre</label><input name="title" required placeholder="Ex : Les premiers leaders"></div>
+     <div class="field"><label>Président·e·s, un par ligne</label><textarea name="people" rows="2" placeholder="Mohamed Moncef Barouni | https://www.linkedin.com/in/..."></textarea></div>
+     <div class="field"><label>Description</label><textarea name="body" rows="3" required placeholder="Une courte description..."></textarea></div>
+     <button class="btn btn-p" type="submit">${hEdit?'Enregistrer':"Ajouter à l'histoire"}</button>${hEdit?' <button type="button" class="btn btn-ghost" onclick="hEdit=null;renderApp()">Annuler</button>':''}
+   </form></div>
+  <div class="panel"><div class="ph"><h3>Entrées (${DB.history.length})</h3><div class="sp"></div><a class="btn btn-ghost btn-sm" href="#history">Voir la page</a></div>
+   ${DB.history.map(h=>`<div class="notifItem"><div class="ic" style="background:${h.type==='milestone'?'linear-gradient(135deg,var(--gold),var(--warn))':'linear-gradient(135deg,var(--blue),var(--cyan))'}">${ico(h.type==='milestone'?'cal':'handover')}</div><div style="flex:1"><b style="font-size:14.5px">${h.year} · ${h.title}</b>${(h.people||[]).length?`<p class="muted" style="font-size:13px">${h.people.map(p=>p.name+(p.linkedin?' (LinkedIn)':'')).join(', ')}</p>`:''}</div><button class="btn btn-ghost btn-sm" onclick="editHistory('${h.id}')" title="Modifier l'entrée">${ico('edit',17)}</button><button class="btn btn-ghost btn-sm" onclick="askDel(&quot;delHistory('${h.id}')&quot;)" title="Supprimer">${ico('trash',17)}</button></div>`).join('')}
+  </div></div>`;
+}
+window.hType=(btn,v)=>{$$('#htype button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');$('[name=type]').value=v;};
+let hEdit=null;
+function editHistory(id){hEdit=id;renderApp();const h=DB.history.find(x=>x.id===id),f=$('.main form');for(const k of['year','cat','title','body'])f[k].value=dec(h[k]);f.people.value=(h.people||[]).map(p=>dec(p.name)+(p.linkedin?' | '+dec(p.linkedin):'')).join('\n');hType($$('#htype button')[h.type==='president'?0:1],h.type);}
+function addHistory(e){e.preventDefault();const f=e.target;
+ const people=f.people.value.split('\n').map(l=>l.split('|')).filter(l=>l[0].trim()).map(l=>({name:E(l[0]),linkedin:safeUrl(l[1]||'')}));
+ const v={year:E(f.year.value),cat:f.cat.value,type:f.type.value,title:E(f.title.value),body:E(f.body.value),people},o=DB.history.find(x=>x.id===hEdit);
+ o?Object.assign(o,v):DB.history.push({id:'h_'+Date.now(),...v});hEdit=null;sortHistory();save();toast('Enregistrer','ok');appGo('histoire');return false;}
+function delHistory(id){DB.history=DB.history.filter(h=>h.id!==id);save();toast('Entrée supprimée');renderApp();}
+
+function appGalerie(u){
+ return `<div class="grid2" style="align-items:start">
+  <div class="panel"><h3 style="margin-bottom:6px">Ajouter une photo</h3>
+   <p class="muted" style="font-size:13.5px;margin-bottom:16px">Elle apparaît dans « Nos actions ». Coche l'option hero pour l'afficher aussi en fond d'accueil.</p>
+   <form onsubmit="return addGallery(event)">
+     <div class="field"><label>Photo</label><input type="file" name="file" accept="image/*" required></div>
+     <div class="field"><label>Libellé</label><input name="label" required placeholder="Ex : Action citoyenne 2027"></div>
+     <div class="field"><label>Catégorie</label><select name="cat"><option>Action</option><option>Formation</option><option>Événement</option><option>Héritage</option></select></div>
+     <label class="ck" style="margin-bottom:18px"><input type="checkbox" name="hero"> Afficher aussi dans le diaporama d'accueil</label>
+     <button class="btn btn-p" type="submit">Ajouter la photo</button>
+   </form></div>
+  <div class="panel"><div class="ph"><h3>Photos (${(DB.gallery||[]).length})</h3><div class="sp"></div><a class="btn btn-ghost btn-sm" href="#actions">Voir la galerie</a></div>
+   ${(DB.gallery||[]).map(g=>`<div class="notifItem"><img src="${galSrc(g)}" style="width:68px;height:50px;object-fit:cover;border-radius:10px;flex:none" alt=""><div style="flex:1"><input class="lbl" value="${g.label}" aria-label="Libellé" onchange="setLabel('${g.id}',this.value)"><p class="muted" style="font-size:12.5px">${g.cat}${g.hero?' · diaporama':''}</p></div><button class="btn btn-ghost btn-sm" onclick="toggleHero('${g.id}')" title="Afficher/retirer du hero">${g.hero?'★':'☆'}</button><button class="btn btn-ghost btn-sm" onclick="askDel(&quot;delGallery('${g.id}')&quot;)" title="Supprimer">${ico('trash',17)}</button></div>`).join('')||emptyBox('Aucune photo')}
+  </div></div>`;
+}
+function addGallery(e){e.preventDefault();const f=e.target,file=f.file.files[0];if(!file)return false;
+ shrink(file,1200,src=>{DB.gallery.unshift({id:'g_'+Date.now(),label:E(f.label.value),cat:f.cat.value,hero:f.hero.checked,src});
+  if(!save()){DB.gallery.shift();toast(FULL,'err');return;}toast('Photo ajoutée','ok');appGo('galerie');});return false;}
+function setLabel(id,v){const g=DB.gallery.find(x=>x.id===id);if(g&&v.trim()){g.label=E(v);save();toast('Libellé enregistré','ok');}}
+function delGallery(id){DB.gallery=DB.gallery.filter(g=>g.id!==id);save();toast('Photo retirée');renderApp();}
+function toggleHero(id){const g=DB.gallery.find(x=>x.id===id);if(g){g.hero=!g.hero;save();toast(g.hero?'Ajoutée au diaporama':'Retirée du diaporama','ok');renderApp();}}
+
+function appOwner(u){
+ return `<div class="panel" style="border:1.5px solid rgba(124,92,252,.35);background:linear-gradient(120deg,#fff,#faf8ff)">
+   <div class="ph"><div><h3>Accès propriétaire</h3><p class="muted" style="font-size:13.5px">Compte fondateur — ${fullName(u)}. Contrôle total, indépendant du bureau en exercice.</p></div></div>
+   <div class="grid3">
+     ${[['🔐','Super-admin',"Vous gardez tous les droits même après une passation de présidence."],
+        ['🗄','Données',"Gestion des membres, publications, notifications et mandats."],
+        ['♻️','Réinitialiser',"Restaurer les données de démonstration d'origine."]].map(c=>`<div class="card" style="box-shadow:none"><div style="font-size:26px">${c[0]}</div><h4 style="margin:8px 0 4px">${c[1]}</h4><p class="muted" style="font-size:13.5px">${c[2]}</p></div>`).join('')}
+   </div>
+ </div>
+ <div class="panel"><div class="ph"><h3>Journal (démo)</h3></div>
+   <table><thead><tr><th>Élément</th><th>Valeur</th></tr></thead><tbody>
+     <tr><td>Membres actifs</td><td>${DB.members.length}</td></tr>
+     <tr><td>Adhésions en attente</td><td>${DB.pending.length}</td></tr>
+     <tr><td>Publications</td><td>${DB.posts.length}</td></tr>
+     <tr><td>Notifications</td><td>${DB.notifs.length}</td></tr>
+     <tr><td>Mandats archivés</td><td>${DB.mandates.length}</td></tr>
+   </tbody></table></div>
+ <div class="panel"><h3 style="margin-bottom:6px">Zone sensible</h3><p class="muted" style="font-size:13.5px;margin-bottom:14px">Réinitialise toutes les données locales de démonstration.</p>
+   <button class="btn btn-ghost" style="border-color:var(--bad);color:var(--bad)" onclick="reset()">♻️ Réinitialiser la démo</button></div>`;
+}
+
+/* ================= FOOTER ================= */
+function footer(){return `<footer><div class="wrap">
+  <div class="cols">
+    <div><a href="#home" class="brand" style="margin-bottom:16px">${brandLogo(true,38)}</a>
+      <p style="font-size:14px;max-width:280px">${T('foot')}</p></div>
+    <div><h5>${T('nav_home')}</h5><a href="#mission">${T('mv_title')}</a><a href="#history">${T('hist_title')}</a><a href="#actions">${T('act_title')}</a><a href="#bureau-all">${T('nav_bureau')}</a><a href="#news-all">${T('nav_news')}</a><a href="#partners">${T('partners_title')}</a></div>
+    <div><h5>${T('contact')}</h5><span class="ft">Jendouba, Tunisie</span><a href="mailto:jcijendouba1977@gmail.com">jcijendouba1977@gmail.com</a><a href="https://jci.cc" target="_blank">JCI International ↗</a></div>
+    <div><h5>Facebook</h5><span class="ft">JCI Jendouba</span></div>
+  </div>
+  <div class="bot"><span>© ${CUR_YEAR} JCI Jendouba</span><span>50 ans de leadership · 1977–2027</span><span class="dev">${{fr:'Développé par',en:'Developed by',ar:'تطوير'}[lang]} <b>Hermi Mouhib</b></span></div>
+</div></footer>`;}
+
+/* ================= GALLERY / HERO SLIDES ================= */
+function galCard(g){const s=galSrc(g);if(!s)return'';const t=(g.cat==='Action'||g.cat==='Événement')?'ev':'an';
+ return `<figure class="gcard reveal" data-c="${g.cat}"><img src="${s}" onclick="galOpen(this)" loading="lazy" alt="${g.label}"><figcaption><span class="tag ${t}">${g.cat}</span><b>${g.label}</b></figcaption></figure>`;}
+function galPick(b,c){$$('#galF .fchip').forEach(x=>x.classList.toggle('on',x===b));$$('#galrow .gcard').forEach(f=>f.style.display=!c||f.dataset.c===c?'':'none');$('#galrow').scrollLeft=0;}
+function galOpen(im){const v=$$('#galrow .gcard').filter(f=>f.style.display!=='none').map(f=>f.querySelector('img'));openLb(v.map(i=>({s:i.src,l:i.nextElementSibling.querySelector('b').textContent})),v.indexOf(im));}
+let lbL=[],lbI=0;
+function openLb(l,i){lbL=l;lbI=i;let d=$('#lb');if(!d){d=document.createElement('div');d.id='lb';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.onclick=e=>{if(e.target===d)closeLb();};document.body.appendChild(d);}
+ d.innerHTML=`<button class="lbx" onclick="closeLb()" aria-label="Fermer">${ico('x',24)}</button>${l.length>1?`<button class="lbp" onclick="lbGo(-1)" aria-label="Précédent">${ico('prev',28)}</button><button class="lbn" onclick="lbGo(1)" aria-label="Suivant">${ico('next',28)}</button>`:''}<figure><img src="${l[i].s}" alt=""><figcaption></figcaption></figure>`;d.querySelector('figcaption').textContent=l[i].l;d.querySelector('.lbx').focus();}
+function lbGo(d){if(lbL.length>1)openLb(lbL,(lbI+d+lbL.length)%lbL.length);}
+function closeLb(){const d=$('#lb');if(d)d.remove();}
+function galScroll(d){const r=document.getElementById('galrow');if(r)r.scrollBy({left:d*358*(document.body.classList.contains('rtl')?-1:1),behavior:'smooth'});}
+function galKey(e){const k=document.body.classList.contains('rtl')?-1:1;if(e.key==='ArrowLeft')galScroll(-k);if(e.key==='ArrowRight')galScroll(k);}
+function startHero(){clearInterval(window._heroT);const el=document.getElementById('heroslides');if(!el)return;
+ const pics=(DB.gallery||[]).filter(g=>g.hero).map(galSrc).filter(Boolean);
+ if(!pics.length){el.style.display='none';return;}
+ el.innerHTML=pics.map((s,i)=>`<img src="${s}" class="${i===0?'on':''}" alt="">`).join('');
+ const imgs=[...el.children];let idx=0;
+ if(imgs.length>1)window._heroT=setInterval(()=>{imgs[idx].classList.remove('on');idx=(idx+1)%imgs.length;imgs[idx].classList.add('on');},4800);}
+
+/* ================= ROUTER ================= */
+function go(hash){
+ const h=(hash||location.hash||'#home').replace(/^#/,'');
+ clearInterval(window._heroT);
+ if(location.hash!=='#'+h)history.replaceState(null,'',location.hash?'#'+h:'#'+h);
+ const isApp=h==='app-dash';
+ document.body.classList.toggle('home',h==='home');
+ $('#nav').style.display=isApp?'none':'';
+ const app=$('#app');
+ if(isApp){renderApp();renderDemo();return;}
+ if(h==='login'){app.innerHTML=viewLogin(false);}
+ else if(h==='join'){app.innerHTML=viewLogin(true);}
+ else if(h==='news-all'){app.innerHTML=viewNewsAll();}
+ else if(h==='bureau-all'){app.innerHTML=viewBureauAll();}
+ else if(h==='history'){app.innerHTML=viewHistory();}
+ else if(/^post-/.test(h)){app.innerHTML=viewPost(h.slice(5));}
+ else{app.innerHTML=viewHome();if(h!=='home'){const el=document.getElementById(h);if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),60);}}
+ trWalk(app);renderNav();renderDemo();initReveal();initCounters();startHero();window.scrollTo(0,0);
+}
+window.go=go;
+addEventListener('hashchange',()=>{const h=location.hash.replace(/^#/,'');
+ // in-page anchors on home should not re-render fully
+ go(location.hash);});
+addEventListener('scroll',()=>{renderNavThrottle();},{passive:true});
+let navRaf;function renderNavThrottle(){if(navRaf)return;navRaf=requestAnimationFrame(()=>{navRaf=0;if($('#app').querySelector('.shell'))return;const so=window.scrollY>40||!document.body.classList.contains('home');if(so!==($('#nav').className==='solid'))renderNav();});}
+
+/* reveal + counters */
+function initReveal(){const els=$$('.reveal');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});els.forEach(el=>io.observe(el));
+ // safety net: never leave content stuck invisible if the observer doesn't fire
+ setTimeout(()=>els.forEach(el=>el.classList.add('in')),2200);}
+function initCounters(){$$('[data-count]').forEach(el=>{const raw=el.textContent;const target=+el.dataset.count;if(!target)return;let cur=0;const step=target/40;const suffix=raw.includes('+')?'+':raw.includes('–')?'':'';
+  if(raw.includes('–')){return;} const t=setInterval(()=>{cur+=step;if(cur>=target){cur=target;clearInterval(t);}el.textContent=Math.floor(cur)+(target>=100?'+':'');},18);});}
+
+/* demo switcher */
+let demoMin=true;
+function renderDemo(){const u=me();const d=$('#demo');
+ d.className=demoMin?'min':'';
+ if(demoMin){d.innerHTML='Démo';d.onclick=()=>{demoMin=false;renderDemo();};return;}
+ d.onclick=null;
+ d.innerHTML=`<div class="hd" onclick="demoMin=true;renderDemo()">🎭 Mode démo</div>
+  <span class="fold" onclick="demoMin=true;renderDemo()">▁</span>
+  <div class="body">
+   ${u?`<div style="font-size:12px;color:rgba(255,255,255,.7);margin-bottom:8px">Connecté : <b style="color:#fff">${u.firstName}</b> (${roleTitle(u.role)})</div>`:''}
+   <button onclick="demoLogin('u_vppr')"><span class="em">👑</span>Owner · VP (toi)</button>
+   <button onclick="demoLogin('u_pres')"><span class="em">🎖</span>Président (Ikbel)</button>
+   <button onclick="demoLogin('u_vpfd')"><span class="em">💼</span>Bureau (Mamoun)</button>
+   <button onclick="demoLogin('u_m1')"><span class="em">👤</span>Membre (exemple)</button>
+   ${u?`<button onclick="logout()"><span class="em">↩</span>Se déconnecter</button>`:`<button onclick="location.hash='#login'"><span class="em">🔑</span>Écran de connexion</button>`}
+  </div>`;
+}
+
+/* boot */
+document.documentElement.lang=lang;document.body.classList.toggle('rtl',lang==='ar');
+</script>
+<script src="config.js"></script>
+<script src="supabase.js"></script>
+<script src="cloud.js"></script>
+</body>
+</html>

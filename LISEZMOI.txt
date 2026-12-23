@@ -1,0 +1,12 @@
+JCI JENDOUBA - MISE EN LIGNE
+
+1. supabase.com : New project (gratuit). Gardez le mot de passe de la base pour vous.
+2. Authentication > Sign In / Providers > Email : desactivez "Confirm email".
+   (Sans serveur email a vous, Supabase n'envoie pas d'email aux membres. Le president valide chaque compte a la main.)
+3. Ouvrez schema.sql, remplacez VOTRE_EMAIL_ICI par votre email, collez tout dans SQL Editor, Run.
+4. Bouton Connect du projet : copiez l'adresse (Project URL) et la cle publique (publishable) dans site/config.js.
+   JAMAIS la cle secrete (secret / service_role).
+5. Netlify : deposez le dossier "site" sur app.netlify.com/drop, connecte a votre compte.
+6. AVANT de partager le lien : ouvrez le site > Rejoindre, avec l'email de l'etape 3. Vous devenez proprietaire.
+7. Ikbel cree son compte. Vous : Membres > Valider, puis Bureau & Passation > Compte lie, sur la ligne President.
+   Il gere ensuite tout seul.
