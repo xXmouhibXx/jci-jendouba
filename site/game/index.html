@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#12344a"><meta name="description" content="Play a tiny JCI Jendouba adventure and discover four ways to make a positive impact."><title>Mission Impact · JCI Jendouba</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header class="top"><div class="brand"><span class="mark"><i></i>JCI</span><div><b>JCI JENDOUBA</b><small>MISSION IMPACT</small></div></div><div class="top-actions"><button id="sound" aria-label="Toggle sound" title="Toggle sound">♪</button><button id="pause" aria-label="Pause game" title="Pause game">Ⅱ</button><button id="restart" aria-label="Restart mission" title="Restart mission">↻</button></div></header>
+<div class="hud"><div class="mission-name"><span id="worldNum">MISSION 01</span><strong id="missionName">Green Jendouba</strong></div><div class="stats"><div class="pill"><span class="token-icon">✦</span><b id="score">0/3</b></div><div class="pill timer" id="timer" hidden>⏱ <b id="timeValue">60</b></div><div class="pill hearts" id="hearts">♥ ♥ ♥</div></div></div>
+<section class="game" id="game" aria-label="2D platform game">
+<canvas id="canvas" width="960" height="540" aria-label="A scrolling world with a young volunteer, platforms and mission collectibles."></canvas>
+<div class="prompt" id="prompt" hidden></div>
+<div class="overlay" id="overlay"><article id="panel"></article></div>
+</section>
+<div class="missionbar" id="missionbar"></div>
+<div class="controls"><div class="dpad"><button class="control" data-control="left" aria-label="Move left">◀</button><button class="control" data-control="right" aria-label="Move right">▶</button></div><div class="objective"><b id="objective">Complete the mission</b><span id="objectiveDetail">Reach the mission flag to continue.</span></div><div class="actionpad"><button class="control act" data-control="act" aria-label="Interact">✦<span>ACT</span></button><button class="control jump" data-control="jump" aria-label="Jump">↑<span>JUMP</span></button></div></div>
+<footer><span>Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>SPACE</kbd> jump · <kbd>E</kbd> interact</span><a href="https://jci.cc/about/" target="_blank" rel="noopener">Discover JCI</a><a href="../index.html#home">← Back to website</a></footer>
+</main><script src="game.js"></script></body></html>
